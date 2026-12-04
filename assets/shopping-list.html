@@ -98,12 +98,17 @@ function render() {
 function card(it, i, data) {
   const pk = it.pick || {};
   const img = pk.img || it.ref_img;
-  const thumb = img
-    ? el("button", {class: "thumb", style: `background:url('${img}') center/cover`, "aria-label": "放大照片",
-        onclick: () => overlay(el("img", {src: img, alt: it.shelf || ""}),
-          el("div", {class: "small"}, pk.img ? (pk.n || "") : "參考照，非該店商品"),
-          pk.url ? el("a", {href: pk.url, target: "_blank", rel: "noopener"}, "開商品頁") : null)})
-    : el("div", {class: "thumb none"}, "沒有照片");
+  let thumb = el("div", {class: "thumb none"}, "沒有照片");
+  if (img) {
+    thumb = el("button", {class: "thumb", "aria-label": "放大照片",
+      onclick: () => overlay(el("img", {src: img, alt: it.shelf || ""}),
+        el("div", {class: "small"}, pk.img ? (pk.n || "") : "參考照，非該店商品"),
+        pk.url ? el("a", {href: pk.url, target: "_blank", rel: "noopener"}, "開商品頁") : null)});
+    const im = el("img", {src: img, alt: "", style: "width:100%;height:100%;object-fit:cover;border-radius:8px"});
+    // Some hosts (e.g. sandboxed artifact viewers) block external images: fall back to a tappable link.
+    im.onerror = () => thumb.replaceWith(el("a", {class: "thumb none", href: img, target: "_blank", rel: "noopener"}, "看照片"));
+    thumb.append(im);
+  }
   const box = el("input", {type: "checkbox", "aria-label": "已拿", onchange: (e) => {
     e.target.checked ? done.add(i) : done.delete(i); update(); }});
   const bits = [it.zh || it.q];

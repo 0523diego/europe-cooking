@@ -52,12 +52,16 @@ description: 歐洲生活煮飯與超市採買助手（meal planning and superma
 
 ## 採買清單（主打功能）
 
-- **有 Bash**：整張清單一次查完，把輸出直接貼給使用者：
-  `python3 scripts/shop.py --country <cc> --chain <chain> list 青蔥 豆腐 雞腿 --format md`
-  用中文食材名即可，字典會轉成當地貨架名；字典沒有的食材用 `=當地詞`。
-- **沒有 Bash**（claude.ai 手機）：照 `references/lookup-mobile.md` 用網頁抓取工具查；抓取失敗就只用 `data/dict/<cc>.tsv` 給貨架名與「別拿」。
+照這個順序試，前一種不行就換下一種（手機和電腦都適用）：
+1. **能執行程式**（Claude Code，或 claude.ai 開了程式執行）：整張清單一次查完，把輸出直接貼給使用者：
+   `python3 scripts/shop.py --country <cc> --chain <chain> list 青蔥 豆腐 雞腿 --format md`
+   用中文食材名即可，字典會轉成當地貨架名；字典沒有的食材用 `=當地詞`。
+2. **腳本查不到東西**（輸出的 `errs` 全是 blocked 或 timeout，通常是 claude.ai 的程式沙盒不能連外網），或環境不能執行程式：照 `references/lookup-mobile.md` 用網頁抓取工具查。
+3. **網頁抓取也失敗**：只用 `data/dict/<cc>.tsv` 給貨架名、「別拿」與替代品，標「?只有名稱」。字典永遠可用。
+
+- 預設輸出是聊天裡的文字清單（照片是可點開的連結），手機上一定看得到。可勾選的 HTML 清單（`assets/shopping-list.html`）只在有 artifact 時當加分項。
 - 信心標籤照實標：✓店內實品／≈參考商品（別家或社群資料）／?不確定，請看照片／?只有名稱。
-- 有 artifact 時用 `assets/shopping-list.html` 做成可勾選的清單。價格、包裝、語言程度限制、替代品與呈現規則見 `references/shopping-list.md`。
+- 價格、包裝、語言程度限制、替代品與呈現規則見 `references/shopping-list.md`。
 
 ## 階段 B：超市現場
 

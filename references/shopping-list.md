@@ -50,11 +50,11 @@
 
 同一家店找替代（字典的「找不到」）→ 同國另一家連鎖 → 異國食材照 preferences 的 `asian_shops` 去補（不同菜系對應的店不同，不要預設都是中國超市）。字典 `avail=asian_shop` 的東西一開始就提醒要另外跑。
 
-## 三種呈現方式
+## 呈現方式
 
-1. **有 artifact（claude.ai）**：用 `assets/shopping-list.html` 填資料做成 artifact：可勾選、點縮圖放大、「別拿」紅字、每項一個「問店員」按鈕（全螢幕大字顯示國家檔的當地問句）。
-2. **沒有 artifact**：用上面的 Markdown 格式。
-3. **Claude Code**：貼 `shop.py --format md` 的輸出。
+1. **預設：聊天裡的文字清單**（上面的 Markdown 格式，照片是「看照片」連結）。手機 app 一定看得到，這是主要的呈現方式。
+2. **加分項：有 artifact 時**，可以再用 `assets/shopping-list.html` 填資料做成可勾選的清單（點縮圖放大、「別拿」紅字、「問店員」大字卡）。外部圖片若被擋，頁面會自動改成「看照片」連結。文字清單仍要先給。
+3. **Claude Code**：貼 `shop.py --format md` 的輸出；想在電腦上開成網頁可用 `--format html`。
 
 ## 階段 B（超市現場）的回覆
 
