@@ -1,0 +1,1 @@
+{"checked":53,"answered":50,"hit_rate":0.96,"misses":[{"id":"doubanjiang","query":"doubanjiang"},{"id":"sunflower_oil","query":"huile de tournesol"}],"errors":[{"id":"eggs","e":"http_503"},{"id":"cornstarch","e":"http_503"},{"id":"white_pepper","e":"http_503"}]}

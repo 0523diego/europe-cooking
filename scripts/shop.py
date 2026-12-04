@@ -190,16 +190,19 @@ def cmd_verify(shop, coverage):
                     res[k] = e.code
         return res
     rows = [r for r in shop.dict.values() if shop.core[r["id"]]["kind"] != "fresh" and r["sold"] == "pack"]
-    misses = []
+    misses, errors = [], []
     for r in rows:
         try:
             hit = score.rank(off.search(data.split(r["query"])[0], shop.cc), r)
         except http.FetchError as e:
-            misses.append({"id": r["id"], "e": e.code})
+            errors.append({"id": r["id"], "e": e.code})    # source failed: not evidence either way
             continue
         if not hit or hit[0]["s"] < 1:
             misses.append({"id": r["id"], "query": data.split(r["query"])[0]})
-    return {"checked": len(rows), "hit_rate": round(1 - len(misses) / max(len(rows), 1), 2), "misses": misses}
+    answered = len(rows) - len(errors)
+    return {"checked": len(rows), "answered": answered,
+            "hit_rate": round(1 - len(misses) / answered, 2) if answered else None,
+            "misses": misses, "errors": errors}
 
 
 def main():
