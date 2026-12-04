@@ -1,0 +1,108 @@
+id	shelf	query	neg	trap	sec	sold	avail	sub	note	verified
+chicken_breast	Filets de poulet	filet de poulet|aiguillettes de poulet|escalope de poulet	pané|panés|cuit|rôti|tranches|dinde	blanc de poulet=熟雞肉片（冷盤火腿類，不是生雞胸）	meat	pack	common	hauts de cuisse de poulet（較嫩，要去骨）	aiguillettes 是切好的雞柳條，快炒方便	llm
+chicken_thigh	Hauts de cuisse de poulet	haut de cuisse de poulet désossé|hauts de cuisse de poulet|médaillons de poulet	mariné|marinés|rôti|rôtis|paprika|curry	pilon=棒棒腿（小腿，不是大腿排）	meat	pack	common	filets de poulet（較柴）	多為帶骨帶皮，要自己剔骨；去骨 désossé 較少見	llm
+chicken_drumstick	Pilons de poulet	pilons de poulet|pilon de poulet	mariné|marinés|rôti|rôtis|pané|panés	manchon=雞翅腿（翅膀上段，比棒棒腿小）	meat	pack	common	cuisses de poulet（整隻雞腿，連大腿）	最便宜的雞肉之一，適合滷、燉	llm
+chicken_wing	Ailes de poulet	ailes de poulet|manchons de poulet	marinées|rôties|barbecue|panées|épicées		meat	pack	common	pilons de poulet	manchons 只有翅腿那一段	llm
+whole_chicken	Poulet entier prêt à cuire	poulet entier|poulet prêt à cuire|poulet PAC	cuit|farci	poulet rôti=已烤好的熟烤雞	meat	pack	common	pilons de poulet	Label Rouge、fermier 較貴但較香	llm
+pork_loin	Filet de porc	côte de porc filet|filet de porc|escalope de porc	cuit|fumé|mariné|tranches|herbes	filet de bacon=煙燻里肌片（熟，冷盤用）	meat	pack	common	échine de porc（梅花肉，較油較嫩）	帶骨豬排叫 côtes；要薄片買 escalopes	llm
+pork_belly	Poitrine de porc	poitrine de porc fraîche|poitrine de porc tranches|poitrine de porc	fumé|cuite|demi-sel|grillée	lardons=培根丁（煙燻或鹽醃，不是生五花）|poitrine fumée=煙燻五花（培根）|poitrine salée=鹽醃五花	meat	pack	common	travers de porc（燉滷可代）	認明 fraîche、沒寫 fumée 的；滷肉炒菜用	llm
+pork_ribs	Travers de porc	travers de porc|travers de porc en morceaux	mariné|marinés|barbecue|caramel|cuit	côtes de porc=帶骨豬排（不是排骨）|petit salé=鹽醃豬肉（煮扁豆用）	meat	pack	common	poitrine de porc	要小塊可請肉櫃切（couper en morceaux）	llm
+pork_mince	Haché de porc	haché de porc|viande hachée de porc|chair à saucisse	bœuf|veau|volaille		meat	pack	some	chair à saucisse（已加鹽調味，餡料要減鹽）	純豬絞肉不一定有，chair à saucisse 最常見	llm
+beef_mince	Viande hachée pur bœuf	viande hachée bœuf|haché pur bœuf|steak haché	porc|veau|volaille|cuisiné		meat	pack	common	haché de porc	steak haché 是壓好的肉餅，捏開也能用；MG＝脂肪%	llm
+beef_steak	Faux-filet	faux-filet|entrecôte|steak à griller	mariné|cuit	steak haché=漢堡肉餅（絞肉，不是牛排）	meat	pack	common	bavette（較便宜，適合切片快炒）	faux-filet 約等於沙朗；rumsteck 較便宜	llm
+beef_stew	Bœuf à bourguignon	bœuf bourguignon|bœuf à braiser|jarret de bœuf	cuisiné|conserve|pommes|carottes		meat	pack	common	joue de bœuf（牛頰，燉很軟）	jarret＝牛腱，紅燒最像台式	llm
+bacon	Poitrine fumée en tranches	poitrine fumée tranches|lardons fumés|bacon	dinde|volaille|végétal		chilled	pack	common	lardons fumés	包裝寫 bacon 的是瘦的煙燻里肌圓片	llm
+chorizo	Chorizo	chorizo|chorizo fort	dinde|volaille|végétal|pizza		chilled	pack	common	merguez（生的辣香腸，要煮熟）	多為即食乾腸切片；fort 是辣味	llm
+lamb	Côtes d'agneau	côtes d'agneau|gigot d'agneau|sauté d'agneau	cuit|mariné|marinées|herbes		meat	pack	common	bœuf à bourguignon	sauté d'agneau 是燉煮用肉塊	llm
+ham_sliced	Jambon blanc	jambon blanc|jambon de Paris|jambon cuit	fumé|volaille|dinde|Bayonne	jambon cru=生火腿（風乾，不是熟火腿）|jambon sec=風乾火腿	chilled	pack	common	blanc de poulet（熟雞肉片）	冷藏肉品區；découenné＝去皮	llm
+salmon	Pavés de saumon	pavé de saumon|filet de saumon|saumon frais	gravlax|mariné|tartare|rillettes	saumon fumé=煙燻鮭魚（冷盤用，不能煎）	fish	pack	common	filet de cabillaud	冷凍區的 pavés 更便宜	llm
+cod	Filet de cabillaud	filet de cabillaud|dos de cabillaud|cabillaud	pané|panés|fumé|meunière	morue=鹽漬鱈魚（要泡水去鹽）	fish	pack	common	colin d'Alaska（冷凍白肉魚，較便宜）	生鮮叫 cabillaud；dos 是厚背肉較貴	llm
+hake	Filet de merlu	filet de merlu|merlu|colin	pané|panés|meunière|bâtonnets|beignets		fish	pack	common	filet de cabillaud	常標 colin；colin d'Alaska 是狹鱈，也可用	llm
+shrimp	Crevettes crues décortiquées	crevettes crues décortiquées|crevettes crues|gambas crues	cocktail|marinées|surimi|cuisinées	crevettes cuites=已煮熟的粉紅蝦（再炒會老）	frozen	pack	common	gambas crues surgelées（帶殼）	冷凍區最划算；生蝦是灰色的	llm
+squid	Anneaux d'encornets	anneaux d'encornets|encornets|calamars	panés|frits|beignets|farcis	romaine=裹粉炸魷魚圈（à la romaine）	frozen	pack	common	seiche（花枝）	冷凍 anneaux 免處理	llm
+mussels	Moules de bouchot	moules de bouchot|moules|moules de corde	marinière|cuisinées|escabèche|conserve|farcies		fish	pack	common	palourdes	秋冬產季便宜；煮前拔掉鬚	llm
+clams	Palourdes	palourdes|coques|praires	conserve|naturel|cuisinées		fish	counter	some	moules de bouchot	多在魚櫃；coques 是較便宜的鳥蛤	llm
+tuna_can	Thon au naturel	thon au naturel|thon à l'huile|miettes de thon	salade|mayonnaise|tomate|piémontaise		dry	pack	common	sardines à l'huile	常備品；miettes 是碎肉較便宜	llm
+mackerel	Maquereau	maquereau|maquereau frais|filets de maquereau	fumé|moutarde|tomate|rillettes|poivre	maquereau au vin blanc=白酒醃漬鯖魚罐頭（偏酸）	fish	counter	common	sardines à l'huile（罐頭）	魚櫃整條便宜，可請店員清內臟（vider）	llm
+salted_cod	Morue salée	morue salée|filet de morue|morue dessalée	accras|cuisinée	brandade=鱈魚馬鈴薯泥（現成料理）	fish	pack	some	filet de cabillaud	salée 要泡水去鹽 24 小時	llm
+sardines	Sardines	sardines fraîches|sardines à l'huile	tomate|citron|piment|rillettes		fish	counter	some	maquereau	生鮮多在夏季魚櫃；罐頭全年在罐頭區	llm
+green_onion	Oignon blanc botte	oignon blanc botte|oignon nouveau|cébette	rouge|frits|confit	ciboulette=細香蔥（細如針的香草，不是青蔥）|poireau=韭蔥（粗，像洋蔥）	produce	loose	some	ciboulette（只能當蔥花點綴）	要帶長綠葉、成把的；沒葉子的 oignon blanc 是洋蔥	llm
+onion	Oignons jaunes	oignons jaunes|oignon jaune|filet d'oignons	confits|grelots|vinaigre	oignons frits=炸洋蔥酥	produce	loose	common	oignon rouge	散裝秤重或 1 kg 網袋	llm
+garlic	Ail	ail blanc|tête d'ail|ail violet	poudre|semoule|déshydraté|confit	ail noir=黑蒜	produce	loose	common	ail haché surgelé（冷凍蒜末）	散裝或網袋裝	llm
+ginger	Gingembre	gingembre frais|gingembre	moulu|poudre|confit|shot|jus	gingembre mariné=壽司醃薑片	produce	loose	common	gingembre moulu（薑粉，風味差很多）	生鮮區散裝秤重	llm
+tomato	Tomates rondes	tomates rondes|tomates grappe|tomates	séchées|concassées|sauce|ketchup|farcies		produce	loose	common	tomates concassées（罐裝，煮醬用）		llm
+potato	Pommes de terre	pommes de terre chair ferme|pommes de terre	chips|surgelées|rissolées|noisettes|flocons		produce	pack	common	patate douce	袋上寫 chair ferme 的適合切絲炒、燉	llm
+carrot	Carottes	carottes|carottes vrac	jus|cuisinées|velouté	carottes râpées=調味胡蘿蔔絲沙拉（已拌醬）	produce	pack	common	potimarron		llm
+cabbage	Chou blanc	chou blanc|chou pointu|chou vert	bruxelles|fleur|kale	chou rouge=紫甘藍|choucroute=酸菜（醃漬高麗菜）	produce	loose	common	chou chinois	chou blanc 最像高麗菜；chou vert 葉皺較硬	llm
+napa_cabbage	Chou chinois	chou chinois|pé-tsaï			produce	loose	common	chou blanc	按顆計價	llm
+bok_choy	Pak choï	pak choï|pak choi|bok choy			produce	pack	some	chou chinois	大型超市或 Grand Frais 較常見	llm
+spinach	Pousses d'épinards	pousses d'épinards|épinards frais|épinards en branches	crème|hachés|soupe|velouté		produce	pack	common	épinards en branches surgelés	生鮮多為袋裝嫩葉；冷凍 en branches 便宜	llm
+broccoli	Brocoli	brocoli|brocolis	soupe|velouté|gratin		produce	loose	common	chou-fleur		llm
+cauliflower	Chou-fleur	chou-fleur	soupe|velouté|gratin|riz		produce	loose	common	brocoli	按顆計價（la pièce）	llm
+bell_pepper	Poivron rouge	poivron rouge|poivrons tricolores	grillés|marinés|farcis|cuisinés		produce	loose	common	poivron jaune		llm
+green_pepper	Poivron vert	poivron vert	grillés|marinés|farcis		produce	loose	common	poivron rouge		llm
+eggplant	Aubergine	aubergine|aubergines	grillées|cuisinées|caviar|marinées		produce	loose	common	courgette		llm
+zucchini	Courgette	courgette|courgettes	spaghetti|soupe|velouté|farcies|grillées		produce	loose	common	aubergine		llm
+cucumber	Concombre	concombre		cornichons=醃漬小黃瓜	produce	loose	common		按根計價（la pièce）	llm
+mushroom	Champignons de Paris	champignons de Paris|champignons de Paris émincés	conserve|bocal|persillade|crème|appertisés		produce	pack	common	pleurotes	émincés 是已切片；brun 較香	llm
+shiitake	Shiitaké	shiitaké|shiitake frais	séchés|déshydratés|poudre		produce	pack	some	champignons de Paris bruns	部分大型超市有小盒裝	llm
+dried_shiitake	Champignons parfumés séchés	champignons parfumés|shiitaké séchés|shiitake déshydratés	poudre|granulés	champignons noirs=黑木耳（不是香菇）	asian	pack	some		超市亞洲貨架偶有，亞洲超市一定有	llm
+bean_sprouts	Pousses de soja	pousses de soja|germes de soja	bocal|conserve|appertisées		produce	pack	common		其實是綠豆芽；新鮮盒裝在蔬果區	llm
+leek	Poireaux	poireaux|poireau	velouté|soupe|fondue|surgelés		produce	loose	common	oignons jaunes	粗、像洋蔥，煮湯燉菜用，不能當青蔥	llm
+chili	Piment rouge	piment rouge|piment oiseau|piment frais	séché|moulu|poudre|sauce|harissa	piment d'Espelette=巴斯克辣椒粉（乾粉）	produce	pack	some	piment de Cayenne moulu（辣椒粉）	亞洲超市選擇多又便宜	llm
+cilantro	Coriandre	coriandre fraîche|coriandre	graines|moulue|surgelée|séchée		produce	pack	common	persil plat（味道不同）	北非或亞洲小店整把更便宜	llm
+basil	Basilic	basilic frais|basilic en pot	séché|pesto|sauce|thaï		produce	pack	common	basilic séché	西式甜羅勒，不是九層塔	llm
+thai_basil	Basilic thaï	basilic thaï|basilic thaïlandais			produce	pack	asian_shop	basilic（甜羅勒，香氣不同）	一般超市的 basilic 是甜羅勒，不是九層塔	llm
+lettuce	Laitue	laitue|batavia|salade romaine			produce	loose	common		法國統稱 salade；batavia 最常見	llm
+daikon	Radis blanc	radis blanc|daïkon|daikon		radis rose=櫻桃蘿蔔（小紅蘿蔔，不是白蘿蔔）|radis noir=黑皮蘿蔔（辛辣，不是白蘿蔔）	produce	loose	some	navet（蕪菁，口感接近）	亞洲超市、Grand Frais 較常見	llm
+corn	Maïs doux	maïs doux en grains|maïs doux|épis de maïs	pop-corn|farine|galettes|soufflé	maïs à éclater=爆米花用玉米粒	dry	pack	common		罐頭玉米粒在罐頭蔬菜區	llm
+pumpkin	Potimarron	potimarron|butternut|potiron	soupe|velouté|graines|purée		produce	loose	common	butternut（全年有，口感較水）	秋冬的 potimarron 最像台灣南瓜，皮可吃	llm
+sweet_potato	Patate douce	patate douce|patates douces	frites|chips|purée		produce	loose	common	potimarron	多為橘肉品種，比台灣地瓜軟甜	llm
+lemon	Citron jaune	citron jaune|citrons	jus|sirop|confit|tarte|limonade	citron vert=萊姆（綠色）	produce	loose	common	citron vert	皮要入菜就買 non traité（未上蠟）	llm
+celery	Céleri branche	céleri branche|céleri	rave|sel|velouté	céleri-rave=根芹菜（球根，不是西洋芹）	produce	loose	common			llm
+eggs	Œufs	œufs frais|œufs plein air|œufs	chocolat|Pâques	œufs de lump=圓鰭魚卵（小罐魚子，不是雞蛋）|œufs de caille=鵪鶉蛋	chilled	pack	common		法國雞蛋常溫販售，多在乳製品區旁	llm
+tofu	Tofu nature	tofu nature|tofu ferme	mariné|soyeux|herbes|olives|basilic	tofu fumé=煙燻豆腐	chilled	pack	common		bio 款偏硬偏乾；亞洲超市的較像台灣板豆腐	llm
+silken_tofu	Tofu soyeux	tofu soyeux|tofu silken	ferme|fumé|dessert		chilled	pack	some	tofu nature	亞洲超市一定有且便宜	llm
+milk	Lait demi-écrémé	lait demi-écrémé|lait entier	chocolat|croissance|fermenté|fraise	lait concentré sucré=煉乳	dry	pack	common		多為常溫 UHT；冷藏區另有 lait frais	llm
+butter	Beurre doux	beurre doux|beurre doux plaquette	cacahuète|margarine|tartiner	beurre demi-sel=含鹽奶油（偏鹹）|beurre salé=含鹽奶油	chilled	pack	common	huile de tournesol	doux＝無鹽；demi-sel、salé＝含鹽	llm
+cream	Crème liquide entière	crème liquide entière|crème fraîche liquide|crème liquide légère	chantilly|soja|avoine|coco	crème dessert=布丁類甜點杯	chilled	pack	common	crème fraîche épaisse（較稠，煮醬可用）	liquide 是液態鮮奶油；épaisse 是濃稠酸奶油	llm
+rice_short	Riz rond	riz rond|riz pour sushi|riz japonais	express|micro-ondes|dessert	riz au lait=米布丁（甜點）	dry	pack	common	riz long grain	亞洲貨架的 riz pour sushi 最像蓬萊米	llm
+rice_long	Riz long grain	riz long grain|riz thaï|riz basmati	express|micro-ondes|cuisiné		dry	pack	common	riz rond	茉莉香米叫 riz thaï 或 riz parfumé	llm
+pasta	Spaghetti	spaghetti|penne|coquillettes	farcies|ravioli|bolognaise|cuisinées		dry	pack	common		coquillettes 是法國常見的小彎管麵	llm
+noodles_asian	Nouilles chinoises	nouilles chinoises|nouilles aux œufs|nouilles de blé	instantanées|saveur|goût		asian	pack	common	spaghetti	超市亞洲貨架常見；instantanées 是泡麵	llm
+rice_noodles	Vermicelles de riz	vermicelles de riz|nouilles de riz	blé|instantanées	vermicelles de soja=冬粉（綠豆粉絲，不是米粉）	asian	pack	common		法國很常見（做 bo bun 用）	llm
+flour	Farine de blé T55	farine de blé T55|farine T55|farine de blé	sarrasin|maïs|riz|complète|épeautre|levure		dry	pack	common	farine T45（偏低筋）	T45 偏低筋、T55 約中筋、T65 做麵包	llm
+cornstarch	Fécule de maïs	fécule de maïs|maïzena|fleur de maïs		farine de maïs=黃色玉米粉（粗粉，不能勾芡）|polenta=玉米粗粒（不能勾芡）	dry	pack	common	fécule de pomme de terre（馬鈴薯澱粉，更像太白粉）	Maïzena 包裝寫 fleur de maïs，就是玉米澱粉	llm
+bread	Pain de mie	pain de mie|pain de mie nature	complet|céréales|grillé	brioche=布里歐甜麵包（含糖奶，會甜）	bakery	pack	common		sans croûte＝去邊吐司	llm
+lentils	Lentilles vertes	lentilles vertes|lentilles corail|lentilles	cuisinées|saucisses|salade		dry	pack	common	pois chiches	乾的最便宜；corail 紅扁豆煮得快	llm
+chickpeas	Pois chiches	pois chiches|pois chiches cuits	farine|houmous|cuisinés|grillés		dry	pack	common	lentilles	罐頭或玻璃罐裝已煮熟，可直接用	llm
+canned_tomato	Tomates concassées	tomates concassées|pulpe de tomates|tomates pelées	sauce|ketchup|cuisinée|provençale	concentré de tomates=番茄糊（濃縮，少量用）	dry	pack	common	coulis de tomates（細滑番茄泥）	做醬用	llm
+dumpling_wrappers	Feuilles de raviolis chinois	pâte à raviolis chinois|feuilles gyoza|feuilles wonton		galettes de riz=越南米紙（春捲用，不是餃子皮）|feuilles de brick=北非薄餅皮（油炸用）	frozen	pack	asian_shop		在亞洲超市冷凍櫃	llm
+soy_sauce	Sauce soja salée	sauce soja salée|sauce soja	teriyaki|yakitori	sauce soja sucrée=甜醬油（偏甜稠，不是一般醬油）	asian	pack	common		認明 salée；sucrée 是甜的	llm
+oyster_sauce	Sauce d'huître	sauce d'huître|sauce huître|sauce aux huîtres			asian	pack	some	sauce soja salée + sucre（只是頂替）	大型超市亞洲貨架常有	llm
+sesame_oil	Huile de sésame grillé	huile de sésame grillé|huile de sésame toasté|huile de sésame			asian	pack	some		認明 grillé 或 toasté（深色）；淺色款不香	llm
+rice_wine	Vin de riz	vin de riz|alcool de riz			asian	pack	asian_shop	xérès sec（雪莉酒，最接近）		llm
+shaoxing_wine	Vin de Shaoxing	vin de Shaoxing|vin jaune de Shaoxing|shaoxing	jura		asian	pack	asian_shop	xérès sec	vin jaune du Jura 是法國酒，不是紹興	llm
+black_vinegar	Vinaigre noir	vinaigre noir|vinaigre de Chinkiang|vinaigre noir chinois		vinaigre balsamique=義式巴薩米克醋（偏甜）	asian	pack	asian_shop	vinaigre de vin rouge + sauce soja + sucre		llm
+rice_vinegar	Vinaigre de riz	vinaigre de riz		vinaigre ménager=清潔用醋（不能吃）	asian	pack	some	vinaigre d'alcool（白醋，酸味較衝）	超市亞洲或壽司貨架	llm
+fish_sauce	Nuoc-mâm	nuoc mam|nuoc-mâm|sauce de poisson		nems=春捲沾醬（已調味稀釋，不是魚露原液）	asian	pack	common		法國超市亞洲貨架常見	llm
+doubanjiang	Toban djan	doubanjiang|toban djan|sauce de fèves pimentée			asian	pack	asian_shop		沒有替代	llm
+sichuan_pepper	Poivre de Sichuan	poivre de Sichuan|baies de Sichuan		5 baies=五色胡椒粒（不是花椒）	asian	pack	some		香料架偶有；亞洲超市一定有	llm
+star_anise	Badiane	badiane|anis étoilé		anis vert=洋茴香籽（不是八角）	sauces	pack	common		香料架；也叫 anis étoilé	llm
+five_spice	Cinq épices	cinq épices|5 épices|cinq parfums	quatre	quatre-épices=法式四香粉（不是五香粉）|5 baies=五色胡椒粒（不是五香粉）	asian	pack	some			llm
+miso	Miso	pâte de miso|miso	instantanée|sachets	soupe miso=即溶味噌湯（不是味噌醬）	asian	pack	some		有機區或亞洲貨架	llm
+gochujang	Gochujang	gochujang|pâte de piment coréenne			asian	pack	some		大型超市韓國貨架偶有；韓國超市一定有	llm
+mirin	Mirin	mirin			asian	pack	some	xérès sec + sucre		llm
+curry_roux	Curry japonais	curry japonais|golden curry	poudre	curry en poudre=印度式咖哩粉（不是日式咖哩塊）	asian	pack	asian_shop		部分大型超市亞洲貨架偶有	llm
+kimchi	Kimchi	kimchi	nouilles|ramen|saveur		chilled	pack	some		冷藏區或亞洲貨架	llm
+frozen_dumplings	Gyoza	gyoza|raviolis chinois|raviolis vapeur	ricotta|fromage|bolognaise		frozen	pack	common		冷凍區；冷凍專賣店 Picard 也有	llm
+sugar	Sucre en poudre	sucre en poudre|sucre blanc|sucre semoule	morceaux|vanillé|roux|gélifiant	sucre glace=糖粉（不是砂糖）	dry	pack	common		法文 sucre en poudre 就是一般砂糖	llm
+salt	Sel fin	sel fin|sel fin iodé|sel de mer fin	nitrité|céleri		dry	pack	common		gros sel 是粗鹽（燉煮用）	llm
+black_pepper	Poivre noir moulu	poivre noir moulu|poivre noir	mélange|baies		sauces	pack	common		香料架；moulu＝研磨好的	llm
+white_pepper	Poivre blanc moulu	poivre blanc moulu|poivre blanc			sauces	pack	common	poivre noir moulu		llm
+olive_oil	Huile d'olive vierge extra	huile d'olive vierge extra|huile d'olive			sauces	pack	common	huile de tournesol	高溫炒菜改用 tournesol 或 arachide	llm
+sunflower_oil	Huile de tournesol	huile de tournesol			sauces	pack	common	huile d'arachide（花生油，耐高溫適合爆香）		llm
+chicken_stock	Bouillon de volaille	bouillon de volaille|bouillon de poule|bouillon cube volaille	bœuf|légumes	court-bouillon=煮魚用香料高湯（不是雞湯）	dry	pack	common	fond de volaille（濃縮雞高湯粉）	fond 偏鹹，少量用	llm
+paprika	Paprika	paprika doux|paprika fumé|paprika			sauces	pack	common		doux 不辣；fumé 有煙燻味	llm
+honey	Miel	miel toutes fleurs|miel liquide|miel	bonbons|nougat		dry	pack	common		crémeux 是結晶的固態蜜	llm
+sesame_seeds	Graines de sésame	graines de sésame|sésame blond|sésame grillé	huile|barre|pain		sauces	pack	common		blond 是白芝麻；sésame noir 是黑芝麻	llm

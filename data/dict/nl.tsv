@@ -1,0 +1,108 @@
+id	shelf	query	neg	trap	sec	sold	avail	sub	note	verified
+chicken_breast	Kipfilet	kipfilet|kipfilet naturel	gemarineerd|gekruid|gegrild|gepaneerd|krokant|shoarma	gerookte kipfilet=煙燻雞胸冷切片（熟食，不是生肉）	meat	pack	common	kippendijfilet（較嫩不易柴）	荷蘭最常見的雞肉；容易柴，切薄片快炒	llm
+chicken_thigh	Kippendijfilet	kippendijfilet|kippendijen	gemarineerd|gekruid|gegrild|shoarma|saté|spiesjes		meat	pack	common	kipfilet	新手最不容易失敗的部位，滷、炒都適合	llm
+chicken_drumstick	Drumsticks	drumsticks|kippendrumsticks|kippenpoten	gemarineerd|gekruid|gegrild|krokant|barbecue		meat	pack	common	kippendijfilet	kippenpoten 是整隻腿（含腿排），更便宜	llm
+chicken_wing	Kippenvleugels	kippenvleugels|kipvleugels	gemarineerd|gekruid|gegrild|krokant|spicy		meat	pack	common	drumsticks		llm
+whole_chicken	Hele kip	hele kip	gegrild|gebraden|gevuld		meat	pack	common	kippenpoten	整隻烤或拆開燉湯都划算	llm
+pork_loin	Varkensfilet	varkensfiletlappen|varkensfilet|varkenshaas	gemarineerd|gekruid|gepaneerd|gerookt	casselerrib=鹽醃煙燻里肌（鹹，有煙燻味）	meat	pack	common	varkenshaas（較嫩較貴）	切薄片快炒；varkensschnitzel 已拍薄也可用	llm
+pork_belly	Speklappen	speklappen|buikspek|varkensbuik	gekruid|gemarineerd|gerookt|ontbijtspek	spekblokjes=醃燻培根丁	meat	pack	common	krabbetjes（燉滷可代）	speklappen 是生五花薄片；整塊叫 buikspek	llm
+pork_ribs	Krabbetjes	krabbetjes|spareribs naturel|varkensribben	voorgegaarde|gemarineerd|barbecue|bbq|smokey|honing	voorgegaarde spareribs=已預煮調味的 BBQ 肋排	meat	pack	common	speklappen（燉滷可代）	生排骨選 krabbetjes；spareribs 多已醃好預煮	llm
+pork_mince	Varkensgehakt	varkensgehakt|gehakt varken	rundergehakt|half|kip|gekruid|gehaktballen		meat	pack	common	half-om-half gehakt（牛豬各半，最常見）		llm
+beef_mince	Rundergehakt	rundergehakt|gehakt rund	varkensgehakt|half|kip|gekruid|gehaktballen		meat	pack	common	half-om-half gehakt（牛豬各半）		llm
+beef_steak	Biefstuk	biefstuk|kogelbiefstuk|entrecote	gemarineerd|tartaar|carpaccio|gehakt|peper		meat	pack	common	varkenshaas	快炒牛肉片可買 biefstuk 自己切	llm
+beef_stew	Runderstoofvlees	runderstoofvlees|sukadelappen|stoofvlees	blik|pot|saus|gekruid|kant-en-klaar		meat	pack	common	runderlappen（較瘦，燉久一點）	紅燒、燉牛肉用；sukadelappen 燉久最軟	llm
+bacon	Ontbijtspek	ontbijtspek|bacon|spekreepjes	kalkoen|vegetarisch|vega|kip		chilled	pack	common	spekblokjes（培根丁）	切條叫 spekreepjes、切丁叫 spekblokjes	llm
+chorizo	Chorizo	chorizo|chorizo worst	vega|vegetarisch|kaas		chilled	pack	common	salami（較不辣）	荷蘭多是可直接吃的熟成切片或整條	llm
+lamb	Lamskoteletten	lamskoteletten|lamsbout|lamsvlees	gemarineerd|gekruid|gehakt		meat	pack	some	runderstoofvlees	土耳其、摩洛哥清真肉舖（halal slager）較多較便宜	llm
+ham_sliced	Achterham	achterham|beenham|schouderham	serrano|parma|prosciutto	rauwe ham=生火腿（風乾，不是熟火腿片）	chilled	pack	common	gerookte kipfilet（煙燻雞胸冷切片）	冷藏 beleg（夾麵包冷盤）區；schouderham 較便宜	llm
+salmon	Zalmfilet	zalmfilet|zalm	gerookt|salade|spread|snippers	gerookte zalm=煙燻鮭魚（冷盤用，不能煎）	fish	pack	common	koolvisfilet（便宜白肉魚）	冷凍 zalmfilet 較便宜	llm
+cod	Kabeljauwfilet	kabeljauwfilet|kabeljauw	gepaneerd|kibbeling|lekkerbekje|vissticks|gerookt		fish	pack	common	koolvisfilet（綠青鱈，更便宜）	冷凍區也有，較便宜	llm
+hake	Heekfilet	heekfilet|heek	gepaneerd|kibbeling		fish	pack	some	koolvisfilet	荷蘭較少見；koolvis、pangasius 是便宜白肉魚	llm
+shrimp	Gamba's	gamba's rauw|rauwe garnalen|tijgergarnalen	gekookt|gekookte|gemarineerd|knoflook|cocktail|salade|kroepoek	hollandse garnalen=已煮熟的小灰蝦（冷盤用）|noorse garnalen=已煮熟的冷水蝦	frozen	pack	common	tijgergarnalen	認明 rauw（生）；gekookt 是已煮熟	llm
+squid	Inktvisringen	inktvisringen|inktvis|pijlinktvis	gepaneerd|gefrituurd|calamaris|paneer		frozen	pack	some		calamaris 多半是裹粉炸好的魷魚圈	llm
+mussels	Mosselen	mosselen|zeeuwse mosselen	saus|zuur|salade|gekookt|pot		fish	pack	common		產季約 7 月到隔年春天，Zeeuwse 最常見	llm
+clams	Venusschelpen	venusschelpen|vongole|kokkels	saus|pot|blik|gekookt		fish	pack	rare	mosselen	一般超市少見；亞洲超市冷凍櫃較有	llm
+tuna_can	Tonijn	tonijnstukken in water|tonijn in olie|tonijn	salade|spread|pasta		dry	pack	common	makreelfilet in blik	常備品	llm
+mackerel	Makreel	makreelfilet|makreel|verse makreel	salade|spread	gerookte makreel=煙燻鯖魚（已熟，可直接吃）	fish	pack	some	makreelfilet in tomatensaus（罐頭）	新鮮的少見；常見的是煙燻或罐頭	llm
+salted_cod	Bakkeljauw	bakkeljauw|zoutvis|gezouten kabeljauw			fish	pack	asian_shop	kabeljauwfilet	蘇利南雜貨店（toko）較有；要泡水去鹽	llm
+sardines	Sardines	sardines in olijfolie|sardines|sardientjes			dry	pack	common	makreelfilet in blik	新鮮的一般超市少見，多是罐頭	llm
+green_onion	Bosui	bosui|lente-ui	gedroogd|zilveruitjes	prei=韭蔥（粗大像大蔥，不能當青蔥）	produce	pack	common	bieslook（細香蔥，撒湯麵可代）	一把（bos）計價；比 prei 細很多	llm
+onion	Uien	uien|gele uien|ui	gefrituurd|crispy|soep|gedroogd	gebakken uitjes=炸洋蔥酥（罐裝／袋裝）|zilveruitjes=醃漬小洋蔥（罐裝）	produce	pack	common	sjalotten（紅蔥頭，味道較細）	gebakken uitjes 可當油蔥酥用	llm
+garlic	Knoflook	knoflook|knoflookbollen|gepelde knoflook	poeder|granulaat|saus|boter|olie|zwarte|brood|gedroogd		produce	pack	common		也有已剝皮的 gepelde knoflook	llm
+ginger	Gember	gember|verse gember	gemalen|poeder|shot|thee|koek|bolus|siroop|stemgember		produce	pack	common	gemalen gember（薑粉，風味差很多）		llm
+tomato	Tomaten	tomaten|trostomaten|roma tomaten	gedroogd|zongedroogd|blik|soep|ketchup|passata|puree|sap		produce	pack	common	tomatenblokjes（罐裝，煮醬用）		llm
+potato	Aardappelen	aardappelen|vastkokende aardappelen|kruimige aardappelen	chips|friet|patat|puree|kroket|rösti|wedges|partjes		produce	pack	common	zoete aardappel	炒燉選 vastkokend 不易散；做泥選 kruimig	llm
+carrot	Winterpeen	winterpeen|wortels|waspeen	sap|erwten|doperwten|hutspot|soep|rauwkost		produce	pack	common	waspeen（較細較甜）	台灣那種大根紅蘿蔔是 winterpeen	llm
+cabbage	Spitskool	spitskool|witte kool	salade|coleslaw|rauwkost	zuurkool=德式酸菜|rode kool=紫甘藍	produce	loose	common	witte kool（較硬，要炒久一點）	spitskool 最接近台灣高麗菜，炒菜用	llm
+napa_cabbage	Chinese kool	chinese kool	salade|kimchi		produce	loose	common	spitskool	一般超市就有，整顆按個計價	llm
+bok_choy	Paksoi	paksoi|pak choi|mini paksoi			produce	pack	common	chinese kool	荷蘭拼法是 paksoi	llm
+spinach	Spinazie	spinazie|verse spinazie|bladspinazie	crème|creme|room|ovenschotel|stamppot		produce	pack	common	bladspinazie（冷凍菠菜）	冷凍的分小塊，煮湯炒蛋方便	llm
+broccoli	Broccoli	broccoli|broccoliroosjes	soep|crème|ovenschotel|salade		produce	loose	common	bloemkool		llm
+cauliflower	Bloemkool	bloemkool|bloemkoolroosjes	rijst|puree|kaas|soep|ovenschotel		produce	loose	common	broccoli		llm
+bell_pepper	Rode paprika	rode paprika|paprika rood|paprika mix	poeder|gerookt|chips|gegrild|saus|spread|pot	paprikapoeder=紅椒粉（香料）	produce	loose	common	puntpaprika（尖長甜椒）	荷蘭 paprika 就是甜椒	llm
+green_pepper	Groene paprika	groene paprika|paprika groen	poeder|gegrild|saus|gevuld		produce	loose	common	rode paprika		llm
+eggplant	Aubergine	aubergine	gegrild|dip|pot		produce	loose	common	courgette		llm
+zucchini	Courgette	courgette	spaghetti|courgetti|soep|linten		produce	loose	common	aubergine		llm
+cucumber	Komkommer	komkommer|snackkomkommer	salade|zuur	augurk=醃酸黃瓜（罐裝）	produce	loose	common		snackkomkommers 大小最像台灣小黃瓜	llm
+mushroom	Champignons	champignons|witte champignons|kastanjechampignons	pot|blik|soep|saus|gemarineerd		produce	pack	common	oesterzwammen（蠔菇）		llm
+shiitake	Shiitake	shiitake|verse shiitake	gedroogd|gedroogde|soep		produce	pack	some	kastanjechampignons		llm
+dried_shiitake	Gedroogde shiitake	gedroogde shiitake|shiitake gedroogd|dried shiitake			asian	pack	asian_shop	verse shiitake（香氣較弱）		llm
+bean_sprouts	Taugé	taugé|tauge	pot|glas|zuur|salade		produce	pack	common		荷蘭超市常年都有；建議燙熟再吃	llm
+leek	Prei	prei|preien	soep|stamppot|ovenschotel|roerbak		produce	loose	common	ui	粗、像洋蔥味，可炒但不能當青蔥（bosui）	llm
+chili	Rode peper	rode pepers|rode peper|chilipeper	gedroogd|gemalen|saus|vlokken|sambal|poeder|cayenne	madame jeanette=極辣的蘇利南燈籠椒	produce	pack	common	sambal oelek（辣椒醬，荷蘭超市必有）		llm
+cilantro	Koriander	verse koriander|koriander	gemalen|zaad|zaden|poeder	peterselie=巴西里（葉形像香菜，味道不同）	produce	pack	common		土耳其、摩洛哥超市整把賣，便宜很多	llm
+basil	Basilicum	verse basilicum|basilicum	gedroogd|pesto|saus|olie		produce	pack	common		西式甜羅勒，不是九層塔	llm
+thai_basil	Thaise basilicum	thaise basilicum|thai basil|horapa			produce	pack	asian_shop		一般超市的 basilicum 是西式甜羅勒	llm
+lettuce	IJsbergsla	ijsbergsla|romaine sla|kropsla	dressing|maaltijdsalade		produce	pack	common			llm
+daikon	Rettich	rettich|daikon|witte rettich	snoepgroente	radijs=櫻桃蘿蔔（小紅圓，不是白蘿蔔）	produce	loose	some	koolrabi（大頭菜，口感接近）	夏秋較常見；亞洲超市一年四季都有	llm
+corn	Maïs	maïs|suikermaïs|maïskolven	popcorn|chips|meel|zetmeel|wafels|tortilla		dry	pack	common		玉米粒罐頭在罐頭區	llm
+pumpkin	Pompoen	flespompoen|pompoen|hokkaido pompoen	soep|pitten|zaden|puree		produce	loose	common	zoete aardappel	hokkaido 皮可吃，口感接近日式南瓜	llm
+sweet_potato	Zoete aardappel	zoete aardappel|zoete aardappelen	friet|frites|chips|puree|wedges		produce	pack	common	pompoen	荷蘭多是橘肉品種，較軟較甜	llm
+lemon	Citroenen	citroenen|citroen	sap|limonade|thee|siroop|curd|taart		produce	pack	common	limoen（萊姆）		llm
+celery	Bleekselderij	bleekselderij|selderij	zout|zaad|soep	knolselderij=根芹菜（圓球根）	produce	pack	common	snijselderij（香草區細葉芹，近台灣芹菜）		llm
+eggs	Eieren	eieren|scharreleieren|vrije uitloop eieren	kwartel|chocolade|gekookt|gekookte|paas		dry	pack	common		荷蘭雞蛋多放常溫貨架，不在冷藏櫃	llm
+tofu	Tofu naturel	tofu naturel|tofu|tahoe	gerookt|gemarineerd|crispy|reepjes|kruiden|silken	tempeh=天貝（發酵黃豆餅，不是豆腐）	chilled	pack	common		在冷藏素食區（vega）；toko 的 tahoe 較便宜	llm
+silken_tofu	Silken tofu	silken tofu|zijden tofu|zachte tofu	stevig|gerookt		chilled	pack	some	tofu naturel	不適合大火炒，涼拌、煮湯用	llm
+milk	Halfvolle melk	halfvolle melk|volle melk|melk	chocolade|chocomel|vla|yoghurt	karnemelk=酪乳（酸的，不是牛奶）|koffiemelk=咖啡用濃縮奶水	chilled	pack	common		旁邊同款紙盒的 vla 是布丁、yoghurt 是優格	llm
+butter	Roomboter	roomboter ongezouten|roomboter	koek|koekjes|croissant|cake|kruiden|knoflook	margarine=人造奶油|halvarine=低脂人造奶油抹醬	chilled	pack	common	olijfolie	認明 roomboter 才是真奶油	llm
+cream	Kookroom	kookroom|slagroom	spuitbus|spray	zure room=酸奶油	chilled	pack	common		料理用 kookroom；要打發選 slagroom	llm
+rice_short	Sushirijst	sushirijst|sushi rijst|ronde rijst	azijn|kit|pakket		asian	pack	common	risottorijst（較硬，可代）	最接近蓬萊米；亞洲超市有大包較划算	llm
+rice_long	Witte rijst	witte rijst|pandanrijst|langkorrelrijst	zilvervliesrijst|kookbuiltjes|magnetron|nasi		dry	pack	common	sushirijst	pandan、jasmijn 較香較軟，接近台灣口感	llm
+pasta	Spaghetti	spaghetti|penne|macaroni	saus|gevuld|maaltijd|kant-en-klaar		dry	pack	common			llm
+noodles_asian	Mie	mie|eiermie|mie nestjes	goreng|kruiden|saus|instant|bamischijf	mihoen=米粉（米做的，不是麵條）	asian	pack	common	spaghetti	Oosterse 區的 mie 是雞蛋麵，炒麵湯麵都行	llm
+rice_noodles	Mihoen	mihoen|rijstnoedels|rijstvermicelli	goreng|kruiden|saus|instant		asian	pack	common		mihoen 是細米粉；寬河粉找 rijstnoedels	llm
+flour	Tarwebloem	tarwebloem|bloem tarwe	volkoren|tarwemeel|pannenkoek|mix|bloemkool	zelfrijzend=自發麵粉（已含泡打粉）	dry	pack	common		一般麵粉叫 tarwebloem，不是 meel	llm
+cornstarch	Maïzena	maïzena|maizena|maïszetmeel	sausbinder|donker|custard	maïsmeel=玉米粗粉（不能勾芡）	dry	pack	common	aardappelzetmeel（更接近台灣太白粉）	勾芡、醃肉用	llm
+bread	Casinobrood	casinobrood|wit brood|witbrood	volkoren|meergranen|paneermeel|beschuit|toast|krenten		bakery	pack	common	tarwebrood	方形白吐司叫 casinobrood，也有半條（half）	llm
+lentils	Linzen	linzen|rode linzen|groene linzen	soep|chips|pasta|salade|curry		dry	pack	common	kikkererwten	罐／瓶裝已煮熟；乾的在 wereldkeuken 區	llm
+chickpeas	Kikkererwten	kikkererwten|kikkererwten in blik	hummus|meel|chips|curry|soep		dry	pack	common	linzen		llm
+canned_tomato	Tomatenblokjes	tomatenblokjes|gepelde tomaten|passata	ketchup|soep|pastasaus	tomatenpuree=濃縮番茄糊（很濃，只放一點）	dry	pack	common	passata（番茄泥，煮醬用）		llm
+dumpling_wrappers	Gyoza vellen	gyoza vellen|dumpling vellen|wonton vellen	groente|kip|kimchi|garnaal|vegan	loempiavellen=春捲皮（較薄、方形，不是餃子皮）	frozen	pack	some	tarwebloem（自己擀皮）	亞洲超市冷凍櫃最齊	llm
+soy_sauce	Sojasaus	sojasaus|ketjap asin|soja saus	manis|zoet|teriyaki|wok	ketjap manis=印尼甜醬油（很甜很稠，不是一般醬油）	asian	pack	common		ketjap asin 是鹹醬油，可直接替代	llm
+oyster_sauce	Oestersaus	oestersaus|oyster sauce			asian	pack	common	sojasaus + suiker（只是頂替）		llm
+sesame_oil	Sesamolie	geroosterde sesamolie|sesamolie	dressing		asian	pack	common		認明 geroosterde（焙炒）才有麻油香	llm
+rice_wine	Rijstwijn	rijstwijn|chinese kookwijn|rice wine			asian	pack	asian_shop	droge sherry（不甜的雪莉酒，最接近）		llm
+shaoxing_wine	Shaoxing rijstwijn	shaoxing|shao hsing|shaoxing rijstwijn			asian	pack	asian_shop	droge sherry（不甜的雪莉酒）		llm
+black_vinegar	Chinese zwarte azijn	zwarte azijn|chinkiang azijn|chinkiang vinegar		balsamico=義式巴薩米克醋（偏甜）	asian	pack	asian_shop	witte wijnazijn + sojasaus（只是頂替）		llm
+rice_vinegar	Rijstazijn	rijstazijn|rijst azijn	sushi		asian	pack	some	natuurazijn（荷蘭一般白醋，較酸）	有 sushi 字樣的是已調味壽司醋	llm
+fish_sauce	Vissaus	vissaus|fish sauce|nam pla			asian	pack	common		沒有替代	llm
+doubanjiang	Chili bean sauce	doubanjiang|toban djan|chili bean sauce			asian	pack	asian_shop	sambal oelek（只有辣，沒有豆瓣香）		llm
+sichuan_pepper	Sichuanpeper	sichuanpeper|szechuanpeper|sichuan peper			asian	pack	asian_shop		沒有替代	llm
+star_anise	Steranijs	steranijs		anijszaad=洋茴香籽（不是八角）	sauces	pack	common		香料區（kruiden）	llm
+five_spice	Vijfkruidenpoeder	vijfkruidenpoeder|five spice			asian	pack	some	steranijs + kaneel（八角加肉桂頂替）		llm
+miso	Misopasta	misopasta|miso pasta|witte miso	soep|instant		asian	pack	some	sojasaus（沒有發酵香）		llm
+gochujang	Gochujang	gochujang|koreaanse chilipasta	tempeh|mayo		asian	pack	some	sambal oelek + suiker（只是頂替）	AH 在 Koreaanse keuken 區	llm
+mirin	Mirin	mirin			asian	pack	some	droge sherry + suiker		llm
+curry_roux	Japanse curry	japanse curry|golden curry|curry blokjes	pasta|thaise|groene|rode|poeder	kerriepoeder=印度式咖哩粉（不是日式咖哩塊）	asian	pack	some		大型超市日式區偶有；亞洲超市一定有	llm
+kimchi	Kimchi	kimchi	chips|saus|gyoza|noodles		chilled	pack	some			llm
+frozen_dumplings	Gyoza's	gyoza|dumplings|dim sum		loempia=春捲（不是水餃）	frozen	pack	common		超市多是日式煎餃；中式水餃找亞洲超市	llm
+sugar	Kristalsuiker	kristalsuiker|witte suiker|suiker	poeder|vanille|gelei|basterd	poedersuiker=糖粉|geleisuiker=果醬糖（加了果膠）	dry	pack	common		滷肉要冰糖可找 kandijsuiker	llm
+salt	Keukenzout	keukenzout|zout|zeezout	vaatwasser|strooi|selderij|knoflook|kruiden		dry	pack	common			llm
+black_pepper	Zwarte peper	zwarte peper gemalen|zwarte peper|peper	saus|steak|chips		sauces	pack	common			llm
+white_pepper	Witte peper	witte peper gemalen|witte peper	saus		sauces	pack	common	zwarte peper		llm
+olive_oil	Olijfolie	olijfolie|extra vierge olijfolie	spray		sauces	pack	common	zonnebloemolie	爆香用一般 olijfolie；extra vierge 涼拌	llm
+sunflower_oil	Zonnebloemolie	zonnebloemolie			sauces	pack	common	olijfolie		llm
+chicken_stock	Kippenbouillon	kippenbouillon|bouillonblokjes kip|kippenfond	rund|groente|vis|soep|vlees		dry	pack	common		blokjes 是湯塊；fond 是瓶裝濃縮高湯	llm
+paprika	Paprikapoeder	paprikapoeder|paprikapoeder gerookt|paprika gemalen	chips|saus		sauces	pack	common		荷蘭 paprika 指甜椒；香料要找 paprikapoeder	llm
+honey	Honing	vloeibare honing|honing	mosterd|ham|dressing|thee		dry	pack	common		料理選 vloeibare（液態）；crème 是固態	llm
+sesame_seeds	Sesamzaad	sesamzaad|geroosterd sesamzaad	olie|tahin|reep|pasta		sauces	pack	common			llm

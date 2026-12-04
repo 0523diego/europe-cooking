@@ -1,68 +1,78 @@
-# spain-cooking
+# europe-cooking
 
-給在西班牙生活的人用的煮飯助手 skill——不限菜系、不限飲食習慣。解決的是一個很具體的問題：**在 Mercadona/Dia 買得到的東西裡，今天煮什麼，而且不要每週都煮一樣的。**
+A [Claude Agent Skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) that plans home-cooked meals and builds supermarket shopping lists for people living in Europe — written first for Taiwanese and other Asian home cooks. ([繁體中文說明](README.zh-TW.md))
 
-原作者是煮台式家常菜的台灣留學生，第一版把這個身分寫死在規則裡（假設每個人都是台灣人、都習慣幾菜幾湯、難找食材清單只列中式調味料）。開源版把這些「因人而異」的東西全部改成 onboarding 問出來、寫進 preferences 的變數——這個 skill 目前**只做到「菜系與飲食偏好」這一層解耦，國家/超市還是綁死西班牙**（換國家要重寫查價腳本，見「已知限制」）。
+## The problem
 
-## 它會做什麼
+You know you need **green onions**. But you are in a Lidl in Berlin, a Mercadona in Pamplona or an Albert Heijn in Utrecht. The label is in German, Spanish or Dutch, the brands are new, and the look-alike next to it is the wrong thing: in Spain `cebolleta` is a jar of pickled onions, in Germany `Lauch` is leek, in France `ciboulette` is chives.
 
-流程刻意分成三個**在時間上分開**的階段，因為實際生活就是這樣：
+This skill turns "青蔥 豆腐 豬五花" into a list you can shop from: **the exact shelf name in that country, a photo you can tap, what not to grab, and what to buy if it is out of stock**, grouped in aisle order.
 
-**A. 討論菜色**（在家、在想）— 確認幾菜幾湯幾人份、廚具狀況，給主菜候選讓你挑，再依主菜配副菜和湯，最後產出菜單與帶商品實拍圖的採買清單。**到這裡為止不生食譜。**
+```
+**蔬果**
+- [ ] **Cebollas tiernas**  ✓店內實品
+  青蔥 · 1 個 · €1.70（€0.57/個） · [看照片](…) · [商品頁](…)
+  別拿：cebolleta＝玻璃罐醃小洋蔥、puerro＝韭蔥｜找不到：cebolla（少了蔥香）
+```
 
-**B. 超市現場**（站在貨架前）— 回覆變短、可以傳照片問「這個可以嗎」、找不到就給替代、看到打折可以臨時改菜。改菜會重新檢查蔬菜、爐口、關鍵食材三件事。**這個階段也不生食譜。**
+## What it does
 
-**C. 要開始煮了**（買好了、回到家）— 用實際買到的東西產出完整食譜和上菜時序表。一餐只生一次。
+- **Three time-separated phases**: plan the meal → in the store → start cooking. No recipe is generated until you have actually bought the food (in real use, more than half of early recipes were wasted once plans changed at the shelf).
+- **Shopping list built from a dictionary**: 107 ingredients × 6 countries (ES, DE, FR, NL, IT, PT) with local shelf names, search terms, look-alike traps, aisle, how the item is sold (pre-packed, loose, staffed counter) and how available it is.
+- **Live product data where it is public**: real prices and photos from Mercadona, Dia and Consum (Spain); photos and aisle from REWE (Germany); community product photos from [Open Food Facts](https://world.openfoodfacts.org) everywhere else; Wikipedia reference photos for fresh produce.
+- **Honest confidence labels**: ✓ in-store product · ≈ reference product (other chain or community data) · ? unsure · ? name only. Photos and prices only come from lookups, never from guesses.
+- **Phone-first list**: a page with checkboxes, tap-to-enlarge photos, red "don't grab" warnings and an **ask-staff card** that shows the question in the local language in large text.
+- **Meal planning rules from real use**: no repeats within 7 days, protein and cuisine rotation, stove/oven scheduling by critical path, leftovers first, key-ingredient checks ("this dish is not the same without Thai basil — do you have it?").
+- **Memory in Google Drive** (preferences, pantry, monthly history), receipt photo → pantry, and a no-memory mode.
+- **Token-lean**: `SKILL.md` is ~7 KB; details live in `references/` and load only in the phase that needs them; `shop.py` returns a ready-to-paste list.
 
-這個切分是這套 skill 最重要的設計。把三件事黏成一條線做完，結果是產出大量會作廢的食譜——實測超過一半的食譜在使用者到超市之後就不算數了，而且他站在走道上根本不會讀。
+## Install
 
-## 為什麼需要這個
+- **Claude Code**: copy this folder to `~/.claude/skills/europe-cooking`.
+- **claude.ai**: zip the folder and upload it under Settings → Capabilities → Skills. Without Bash, the skill uses `references/lookup-mobile.md` (plain GET URLs) and the dictionary.
 
-一般 AI 給食譜的三個問題，這個 skill 針對性處理：
+Then just talk to Claude: "今天晚餐吃什麼？", "幫我列買菜清單", "I'm at REWE and can't find green onions".
 
-- **推薦會重複**：模型每次都從同樣的先驗出發。解法是把煮菜紀錄當成硬約束，主菜 7 天內不重複、蛋白質和菜系輪替。
-- **買不到的食材**：一般食譜預設你在自己國家的超市。解法是查 Mercadona/Dia 即時價格與商品圖，並依 onboarding 問到的菜系背景，標注哪些食材在西班牙一般超市買不到、哪些有堪用替代（見 `references/cuisine-profiles/`）。
-- **爐口排不開**：食譜各寫各的，沒人管你只有兩口爐。解法是每道菜標「佔哪一路」，總時間算關鍵路徑，排不出來就換菜。
-- **太早給食譜**：你只是在想今天吃什麼，它給你一份三十步的食譜。解法是三階段切分，確定要煮之前不生食譜。
+## The `shop.py` CLI (Python 3 standard library + curl, no dependencies)
 
-## 安裝
+```bash
+python3 scripts/shop.py --country es --chain mercadona list 青蔥 豆腐 豬五花 --format md
+python3 scripts/shop.py --country de --chain rewe list 豆腐 "=Frühlingszwiebeln" --format html > list.html
+python3 scripts/shop.py --country fr resolve 青蔥            # dictionary only, offline
+python3 scripts/shop.py --country nl chains                  # which chains give what data
+python3 scripts/shop.py doctor                               # health check of every live source
+```
 
-把整個資料夾放進你的 skills 目錄，或打包成 `.skill` 上傳。
+## Data sources and limits
 
-## 設定
+| Country | Live prices + photos | Photos + aisle, no price | Everything else |
+|---|---|---|---|
+| Spain | Mercadona, Dia, Consum | | Open Food Facts + dictionary |
+| Germany | | REWE | Open Food Facts + dictionary |
+| France, Netherlands, Italy, Portugal | | | Open Food Facts + dictionary |
 
-打開 `SKILL.md`，最上面的「個人設定」區塊只剩兩項需要手動改（因為換了要動到程式碼）：
+- Only public, no-login endpoints are used, with no cookies and no browser disguise. Chains that refused plain requests when tested (`blocked` in `data/registry.json`: e.g. Lidl, Albert Heijn, Jumbo, Carrefour) are **never requested**. See `docs/endpoint-probe-2026-12-04.md`.
+- The store endpoints are not official APIs and may change; `shop.py doctor` reports which still work, and the skill falls back to the dictionary.
+- Prices are reference prices; in-store prices and offers may differ.
+- The Spain dictionary comes from real shopping. **The other five countries were drafted with an AI model** (`verified=llm` in each row) and need checking by people who shop there.
+- Product data and images from Open Food Facts are available under the Open Database License / CC BY-SA. Reference photos come from Wikipedia/Wikimedia Commons under their respective licenses.
 
-| 設定項 | 說明 |
-|---|---|
-| 超市 / 查價來源 | 目前綁定 Mercadona（西班牙）。換國家要改 `scripts/` 底下的查價模組 |
-| Drive 資料夾 ID | 存偏好、庫存、煮菜紀錄的 Google Drive 資料夾。**留空會跑無記憶模式**，功能正常但每次要重講冰箱狀況 |
+## Contributing
 
-其他所有「因人而異」的東西——菜系背景、想不想吃當地菜、飲食底線、語言能力、廚具、預算——**都不用手動編輯檔案**，第一次跟它聊天時它會用 onboarding 問完自動存進 preferences。如果這次環境有 Google Drive 工具，它也會主動問要不要幫你建立記憶用的資料夾，不用自己先手動建。
+- **Fix a shelf name or add a trap**: edit `data/dict/<country>.tsv` and set `verified` to `y` if you checked it in a store. Schema: `data/README.md`.
+- **Add a country**: add `data/dict/<cc>.tsv` (one row per id in `data/ingredients-core.tsv`), `references/countries/<cc>.md` (template in `_TEMPLATE.md`) and an entry in `data/registry.json`.
+- **Add a supermarket**: only for a public, no-login endpoint. Add `scripts/adapters/<chain>.py` (`get_url` + `parse`), set the chain to `live` or `catalog` in the registry, and add a canary to `shop.py doctor`.
+- **Add a cuisine** (Korean, Indian, …): add `references/cuisine-profiles/<cuisine>.md`.
 
-要用記憶功能的話（或讓它自動幫你建），Drive 裡需要一個資料夾，裡面放三份 Google Docs：
+```bash
+python3 -m unittest discover -s tests -t .         # offline data and matching tests
+LIVE=1 python3 -m unittest discover -s tests -t . -p test_live.py   # network canaries
+```
 
-- `煮飯-preferences`：菜系背景、口味、想不想吃當地菜、飲食底線、語言能力、預算、廚具、忌口、預設份數、預設餐型
-- `煮飯-pantry`：冰箱現有食材
-- `煮飯-history-YYYY-MM`：當月煮菜紀錄（按月切檔）
+## Credits
 
-想幫自己的菜系補一份「西班牙買不到什麼」的清單，照 `references/cuisine-profiles/README.md` 的模板加一個檔案就好，不用改 SKILL.md。
+Started as `spain-cooking`, a skill a Taiwanese student in Spain built for their own kitchen. This version was built with Claude Code: Claude Opus helped plan the architecture and Claude Sonnet wrote the code, with product decisions made by the author.
 
-## 查價的技術細節
-
-`scripts/mercadona.py` 打的是 Mercadona 官網前端在用的 Algolia 公開搜尋端點，免登入，回傳品名、價格、每公斤單價和商品實拍圖 URL。
-
-**這不是官方 API。** 金鑰是從他們網站前端抓的公開查詢金鑰，隨時可能失效或更換。自用沒問題，但不要拿去做高頻請求或商業用途。壞掉的話 skill 會退回用估計值並明講。
-
-倉庫代碼（warehouse）預設 4315。Mercadona 多數商品全國定價，各倉價差通常在幾分錢，不值得為此卡住流程。
-
-## 已知限制
-
-- 綁死西班牙。換超市要重寫查價模組。
-- 價格是參考價，實體店與線上可能有出入，生鮮秤重區和特價品尤其。
-- Google Drive 連接器不能改文件內容，所以更新紀錄要靠「先把舊檔改名、再建同名新檔」兩步（改名不需授權一定成功；反過來先建新檔再丟舊檔進垃圾桶的話，垃圾桶操作需要授權且可能被拒絕，會留下兩份同名文件）。
-- 亞洲食材（麻油、九層塔、米酒、豆瓣醬等）一律要另外跑亞洲超市，skill 只負責提醒。
-
-## 授權
+## License
 
 MIT

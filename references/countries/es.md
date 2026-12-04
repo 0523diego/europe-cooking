@@ -44,7 +44,7 @@
 ## 問店員句型
 | 中文 | 當地說法 |
 |---|---|
-| 請問 X 在哪裡？ | Perdone, ¿dónde está X? |
+| 請問 X 在哪裡？ | Perdone, ¿dónde puedo encontrar X? |
 | 有沒有 X？ | ¿Tienen X? |
 | 這個是 X 嗎？ | ¿Esto es X? |
 | 可以給我 N 公克嗎？ | ¿Me pone N gramos, por favor? |

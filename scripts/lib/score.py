@@ -55,14 +55,18 @@ def score(name, row, raw_term=None, fresh=False):
     else:
         penalty = 0
     if row:
-        for local, _ in data.traps(row):
-            if _contains(nt, local):
-                return None
         phrases = [row.get("shelf", "")] + data.split(row.get("query"))
+        matched = [p for p in phrases if p and _contains(nt, p)]
+        for local, _ in data.traps(row):
+            # a trap that is part of a correct name (e.g. 'albahaca' inside 'Albahaca tailandesa')
+            # must not drop a product that fully matches that correct name
+            if _contains(nt, local) and not any(toks(local) <= toks(p) for p in matched):
+                return None
     else:
         phrases = [raw_term or ""]
+        matched = [p for p in phrases if p and _contains(nt, p)]
     s = 0
-    if any(_contains(nt, p) for p in phrases if p):
+    if matched:
         s += 3
     else:
         best = max((len(toks(p) & nt) / max(len(toks(p)), 1) for p in phrases if p), default=0)

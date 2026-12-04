@@ -17,7 +17,7 @@ def get_url(term, cc, store_tag=None, limit=3):
     return u + f"&json=1&page_size={limit}&fields={FIELDS}"
 
 
-def search(term, cc, store_tag=None, limit=3):
+def search(term, cc, store_tag=None, limit=8):
     url = get_url(term, cc, store_tag, limit)
     raw = cache.get(url, TTL)
     if raw is None:

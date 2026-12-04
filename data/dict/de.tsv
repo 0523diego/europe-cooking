@@ -1,0 +1,108 @@
+id	shelf	query	neg	trap	sec	sold	avail	sub	note	verified
+chicken_breast	Hähnchenbrustfilet	Hähnchenbrustfilet|Hähnchenbrust	paniert|mariniert|gegrillt|Aufschnitt|Nuggets	Pute=火雞（不是雞）	meat	pack	common	Hähnchen-Innenbrustfilet（雞柳，較嫩）	便宜好買；切薄片快炒	llm
+chicken_thigh	Hähnchenoberkeule ohne Knochen	Hähnchenoberkeule ohne Knochen|Hähnchen Oberschenkel|Hähnchenoberkeule	paniert|mariniert|gewürzt|gegrillt	Unterkeule=棒棒腿（帶骨小腿，不是大腿排）|Unterschenkel=棒棒腿（同 Unterkeule）	meat	pack	some	Hähnchenoberkeule mit Knochen（帶骨大腿，自己去骨）	Ober＝大腿、Unter＝小腿；去骨的常在肉櫃	llm
+chicken_drumstick	Hähnchenunterkeulen	Hähnchenunterkeulen|Hähnchen Unterschenkel|Hähnchenschenkel	gewürzt|mariniert|gegrillt|paniert	Oberkeule=大腿（不是棒棒腿）|Oberschenkel=大腿（不是棒棒腿）	meat	pack	common	Hähnchenschenkel（整隻腿，含大腿）	便宜，適合滷、烤；Keule／Schenkel 是整隻腿	llm
+chicken_wing	Hähnchenflügel	Hähnchenflügel|Chicken Wings	mariniert|gewürzt|BBQ|paniert|gegrillt		meat	pack	common	Hähnchenunterkeulen（棒棒腿）	很多已調味 (gewürzt)，認明 natur	llm
+whole_chicken	Hähnchen ganz	Hähnchen ganz|frisches Hähnchen|Brathähnchen	gegrillt|Grill|Keule|Brust|Flügel	Suppenhuhn=老母雞（肉硬，只適合燉湯）	meat	pack	common	Hähnchenschenkel（整隻腿）	冷凍整雞更便宜；Suppenhuhn 燉雞湯很適合	llm
+pork_loin	Schweinelachs	Schweinelachs|Schweinerücken|Schweinekotelett	mariniert|gewürzt|paniert|Gyros	Kasseler=鹽醃煙燻里肌（已熟，不是生肉）|Kassler=鹽醃煙燻里肌（同 Kasseler）|Lachsschinken=煙燻生里肌火腿（冷盤）	meat	pack	common	Schweineschnitzel（薄片肉排，炸豬排用）	這裡的 Lachs 是里肌，不是鮭魚	llm
+pork_belly	Schweinebauch	Schweinebauch|Schweinebauchscheiben|Bauchscheiben	geräuchert|gepökelt|gegart|mariniert|gewürzt	Speck=鹽醃煙燻五花（Bauchspeck、培根類，不是生五花）	meat	pack	common	Schweinenacken（梅花肉，燉滷可代）	Schweinebauch 是生的；Bauchspeck 是醃燻過的	llm
+pork_ribs	Spareribs	Spareribs natur|Schälrippchen|Schweinerippchen	mariniert|BBQ|gegart|gewürzt|Honig	Kasseler=鹽醃煙燻（已熟，不是生排骨）	meat	pack	some	Schweinebauch（五花，燉滷可代）	多半已醃或已熟，認明 natur／roh	llm
+pork_mince	Schweinehackfleisch	Schweinehackfleisch|Schweinehack	Rind|gemischt|gewürzt	Mett=調味生豬絞肉（已加鹽胡椒，生吃用）	meat	pack	common	Hackfleisch gemischt（豬牛混合絞肉，最常見）	gemischt 最常見，包水餃也行	llm
+beef_mince	Rinderhackfleisch	Rinderhackfleisch|Rinderhack	Schwein|gemischt|gewürzt|Burger		meat	pack	common	Hackfleisch gemischt（豬牛混合絞肉）		llm
+beef_steak	Rinderhüftsteak	Hüftsteak|Rumpsteak|Rindersteak	mariniert|paniert|gewürzt		meat	pack	common	Schweinelachs（豬里肌）	Hüftsteak 最常見；Rumpsteak 較貴較嫩	llm
+beef_stew	Rindergulasch	Rindergulasch|Rinderbeinscheibe|Suppenfleisch	gemischt|Schwein|Konserve|Dose		meat	pack	common	Schweinegulasch（豬肉塊，燉煮更便宜）	Beinscheibe 是帶骨牛腱片，適合紅燒、燉湯	llm
+bacon	Bacon	Bacon|Frühstücksspeck|Speckwürfel	Pute|vegan|Chips|Geflügel		chilled	pack	common	Bauchspeck geräuchert（整塊煙燻五花）	Frühstücksspeck＝培根片；Speckwürfel＝培根丁	llm
+chorizo	Chorizo	Chorizo|Chorizo in Scheiben	vegan|vegetarisch|Pute		chilled	pack	common	Cabanossi（煙燻細香腸）	多是切片冷盤；整條的可切片下鍋	llm
+lamb	Lammkoteletts	Lammkoteletts|Lammkeule|Lammfleisch	mariniert|gewürzt		meat	pack	some	Rindergulasch（牛肉塊）	常是冷凍紐西蘭羊；土耳其超市較多	llm
+ham_sliced	Kochschinken	Kochschinken|Hinterschinken|gekochter Schinken	Pute|Geflügel	Schwarzwälder=黑森林煙燻生火腿（不是熟火腿）|Lachsschinken=煙燻生里肌火腿|Rohschinken=生火腿（風乾，不是熟火腿）	chilled	pack	common	Putenbrust Aufschnitt（火雞胸冷盤）	只寫 Schinken 可能是生火腿；認明 Koch-	llm
+salmon	Lachsfilet	Lachsfilet|Wildlachsfilet|Lachs	geräuchert|Graved|Stremel|Schwein	Seelachs=綠青鱈（白肉魚，不是鮭魚）|Räucherlachs=煙燻鮭魚（冷盤，不能煎）|Lachsschinken=豬肉火腿（不是魚）|Schweinelachs=豬里肌（不是魚）	fish	pack	common	Kabeljaufilet（鱈魚）	冷凍 Lachsfilets 最划算	llm
+cod	Kabeljaufilet	Kabeljaufilet|Kabeljau|Skrei	paniert|Backfisch|geräuchert	Schlemmerfilet=已鋪醬料的焗烤魚排|Fischstäbchen=裹粉炸魚條	frozen	pack	common	Alaska-Seelachsfilet（綠青鱈，更便宜）	冷凍最划算；新鮮的在魚櫃 Fischtheke	llm
+hake	Seehechtfilet	Seehechtfilet|Seehecht	paniert|Backfisch	Schlemmerfilet=已鋪醬料的焗烤魚排	frozen	pack	some	Alaska-Seelachsfilet（綠青鱈）	德國較少見，多為冷凍	llm
+shrimp	Garnelen roh	Garnelen roh geschält|Riesengarnelen roh|Garnelen	gekocht|mariniert|Knoblauch|Cocktail|Surimi	Krabben=北海小褐蝦（已煮熟，很小）|gegart=已煮熟的蝦（再炒會老）	frozen	pack	common	Garnelen gegart（熟蝦，起鍋前再下）	冷凍的最划算；認明 roh（生）	llm
+squid	Tintenfischringe	Tintenfischringe|Calamari|Tintenfischtuben	paniert|frittiert|Knoblauch	Backteig=裹麵衣的炸魷魚圈	frozen	pack	some	Garnelen roh（生蝦）	多是裹粉的，認明 natur	llm
+mussels	Miesmuscheln	Miesmuscheln|Miesmuscheln frisch	Sud|Marinade|Glas|Weißwein|gegart|Knoblauch		fish	pack	some	Garnelen roh（生蝦）	9–4 月產季在冷藏魚區；冷凍的多已煮熟	llm
+clams	Venusmuscheln	Venusmuscheln|Vongole	Glas|Sauce|Sud		frozen	pack	rare	Miesmuscheln（淡菜）	新鮮的少見；亞洲超市冷凍櫃較有	llm
+tuna_can	Thunfisch	Thunfisch in eigenem Saft|Thunfisch in Öl|Thunfischfilets	Salat|Creme|Pizza|Sauce		dry	pack	common	Makrelenfilets（鯖魚罐頭）	常備品	llm
+mackerel	Makrelenfilets	Makrelenfilets naturell|Makrelenfilets in Öl|Makrele	Tomate|Senf|Curry|Paprika		dry	pack	common	Thunfisch（鮪魚罐頭）	罐頭多茄汁；Räuchermakrele 是煙燻熟魚，可直接吃	llm
+salted_cod	Klippfisch	Klippfisch|Bacalhau		Stockfisch=風乾鱈魚（未鹽漬，要泡好幾天）	fish	pack	rare	Kabeljaufilet（新鮮鱈魚）	葡萄牙小店才有；要泡水去鹽	llm
+sardines	Sardinen	Sardinen in Olivenöl|Sardinen	Tomate|Paste		dry	pack	common	Makrelenfilets（鯖魚罐頭）	新鮮的少見，多是罐頭	llm
+green_onion	Frühlingszwiebeln	Frühlingszwiebeln|Lauchzwiebeln	getrocknet|gefriergetrocknet	Porree=韭蔥（粗大，不是青蔥）|Schnittlauch=細香蔥（細如草，香草用）	produce	loose	common	Lauch（韭蔥，切細爆香可代）	Lauchzwiebeln＝青蔥；只寫 Lauch／Porree 是韭蔥	llm
+onion	Zwiebeln	Speisezwiebeln|Zwiebeln	getrocknet|Granulat|Ringe|Schmalz|Frühlingszwiebeln|Lauchzwiebeln	Röstzwiebeln=炸洋蔥酥（脆的，撒飯用）	produce	pack	common	Rote Zwiebeln（紫洋蔥）	多是 1–2 kg 網袋；Gemüsezwiebel 是大顆洋蔥	llm
+garlic	Knoblauch	Knoblauch|Knoblauch Netz	Granulat|Pulver|Paste|Öl|schwarz|Soße|Dip	Bärlauch=春季野蒜葉（不是大蒜）	produce	pack	common	Knoblauchgranulat（蒜粒粉，風味差）	網袋或單顆賣	llm
+ginger	Ingwer	Ingwer|Ingwer frisch	gemahlen|Pulver|Shot|Tee|kandiert|eingelegt|Sushi	Kurkuma=薑黃（橘色根莖，不是薑）	produce	loose	common	Ingwer gemahlen（薑粉，風味差很多）	散裝秤重；常和 Kurkuma 放在一起	llm
+tomato	Tomaten	Rispentomaten|Strauchtomaten|Tomaten	passiert|gehackt|getrocknet|Mark|Ketchup|Sauce|Dose		produce	loose	common	Gehackte Tomaten（罐頭，煮醬用）	Rispen／Strauch 是帶藤番茄	llm
+potato	Kartoffeln	Kartoffeln festkochend|Kartoffeln|Speisekartoffeln	Chips|Pommes|Püree|Kroketten|Salat|Puffer|Rösti	Süßkartoffel=地瓜（不是馬鈴薯）	produce	pack	common	Süßkartoffeln（地瓜）	festkochend 適合炒、燉；mehligkochend 適合薯泥	llm
+carrot	Möhren	Möhren|Karotten	Saft|Glas|Erbsen|Brei		produce	pack	common	Hokkaido-Kürbis（南瓜）	Möhren 和 Karotten 是同一種	llm
+cabbage	Weißkohl	Weißkohl|Spitzkohl|Weißkraut	Krautsalat|Salat	Rotkohl=紫甘藍|Sauerkraut=德國酸菜（醃漬發酵）|Rosenkohl=球芽甘藍	produce	loose	common	Spitzkohl（尖頭高麗菜，葉嫩）	南德叫 Weißkraut；Spitzkohl 葉嫩，快炒首選	llm
+napa_cabbage	Chinakohl	Chinakohl	Salat|Kimchi		produce	loose	common	Spitzkohl（尖頭高麗菜）	德國超市很常見又便宜	llm
+bok_choy	Pak Choi	Pak Choi|Pak Choy			produce	pack	some	Chinakohl（大白菜）	REWE、Edeka 較常有；亞洲超市一定有	llm
+spinach	Blattspinat	Babyspinat|Blattspinat|Spinat	Creme|Lasagne|Pizza|Smoothie	Rahmspinat=奶油菠菜泥（已調味）	produce	pack	common	Blattspinat TK（冷凍菠菜）	新鮮多是 Babyspinat 盒裝；冷凍的便宜	llm
+broccoli	Brokkoli	Brokkoli	Suppe|Creme|Auflauf		produce	loose	common	Blumenkohl（白花椰菜）		llm
+cauliflower	Blumenkohl	Blumenkohl	Suppe|Creme|Auflauf|Reis		produce	loose	common	Brokkoli（綠花椰菜）	按顆計價（Stück）	llm
+bell_pepper	Paprika rot	Paprika rot|Spitzpaprika|Paprika Mix	Pulver|edelsüß|Chips|Mark|Creme|gefüllt|eingelegt|Glas		produce	loose	common	Paprika gelb（黃甜椒）	德文 Paprika 就是甜椒；常 3 色一袋	llm
+green_pepper	Paprika grün	Paprika grün	Pulver|gefüllt|eingelegt|Glas	Peperoni=辣椒（會辣，不是青椒）	produce	loose	common	Paprika rot（紅甜椒）	Peperoni 在德國是辣椒，不是青椒	llm
+eggplant	Aubergine	Aubergine|Auberginen	gegrillt|eingelegt|Creme|Glas		produce	loose	common	Zucchini（櫛瓜）	多是圓胖的歐洲茄子；長茄子在亞洲超市	llm
+zucchini	Zucchini	Zucchini	Spaghetti|Nudeln|gegrillt|eingelegt		produce	loose	common	Aubergine（茄子）		llm
+cucumber	Salatgurke	Salatgurke|Snackgurken|Minigurken	sauer|Glas|Senf|Essig	Gewürzgurken=酸黃瓜（醃漬罐頭）	produce	loose	common	Snackgurken（迷你小黃瓜，最像台灣的）	Salatgurke 粗長、按根賣	llm
+mushroom	Champignons	Champignons weiß|Champignons braun|Champignons	Glas|Dose|Konserve|Rahm|Sauce|Creme|Suppe		produce	pack	common	Kräuterseitlinge（杏鮑菇）	白、棕兩種都可；罐頭的別拿	llm
+shiitake	Shiitake	Shiitake Pilze|Shiitake frisch	getrocknet|Glas|Sauce		produce	pack	some	Kräuterseitlinge（杏鮑菇）	生鮮區小盒裝，不是每家都有	llm
+dried_shiitake	Shiitake getrocknet	Shiitake getrocknet|getrocknete Shiitake	Brühe|Pulver|Sauce	Mu-Err=黑木耳（不是香菇）	asian	pack	some	Steinpilze getrocknet（乾牛肝菌，香味不同）	Asia 貨架有時有；亞洲超市更大更便宜	llm
+bean_sprouts	Sojasprossen	Sojasprossen|Mungobohnensprossen|Sojabohnenkeimlinge			produce	pack	some		Sojasprossen 多半就是綠豆芽；也有罐裝	llm
+leek	Lauch	Lauch|Porree	Suppe|Creme|Quiche|Kuchen	Lauchzwiebeln=青蔥（細，不是韭蔥）|Schnittlauch=細香蔥（香草，不是韭蔥）|Bärlauch=野蒜葉（不是韭蔥）	produce	loose	common	Zwiebeln（洋蔥）	Lauch 和 Porree 同一種；粗大、味似洋蔥	llm
+chili	Chilischoten	Chili rot|Chilischoten|Peperoni	getrocknet|Flocken|Sauce|Pulver|eingelegt|Glas|Salami|gemahlen		produce	pack	common	Chiliflocken（乾辣椒片）	生鮮區小盒裝；Peperoni 在德國是辣椒	llm
+cilantro	Koriander	Koriander|Koriander frisch	gemahlen|Samen|ganz|getrocknet	Petersilie=巴西里（平葉的長得很像香菜）	produce	pack	some	Petersilie glatt（平葉巴西里，味道不同）	盆栽或小盒裝；Koriander gemahlen 是籽粉	llm
+basil	Basilikum	Basilikum|Basilikum Topf	getrocknet|Pesto|gefriergetrocknet|Sauce|Thai		produce	pack	common	Basilikum getrocknet（乾燥羅勒）	盆栽很常見；這是甜羅勒，不是九層塔	llm
+thai_basil	Thai-Basilikum	Thai Basilikum|Thai-Basilikum|Horapa			produce	pack	asian_shop	Basilikum（甜羅勒，香氣差很多）	一般超市極少；Basilikum 是甜羅勒	llm
+lettuce	Eisbergsalat	Eisbergsalat|Kopfsalat|Romana Salatherzen	Dressing|Mix		produce	loose	common		按顆賣；Romana 可炒可燙	llm
+daikon	Rettich	Rettich weiß|Rettich|Daikon		Radieschen=小紅蘿蔔（櫻桃蘿蔔，不是白蘿蔔）|Meerrettich=辣根（嗆辣調味，不是白蘿蔔）	produce	loose	some	Kohlrabi（大頭菜，燉湯可代）	德國 Rettich 就是白蘿蔔，較細較辣	llm
+corn	Gemüsemais	Gemüsemais|Zuckermais|Maiskolben	Popcorn|Mehl|Grieß|Chips|Stärke|Waffeln		dry	pack	common		罐頭或真空包熟玉米棒 (vorgegart)	llm
+pumpkin	Hokkaido-Kürbis	Hokkaido Kürbis|Butternut Kürbis|Kürbis	Kerne|Suppe|Öl|Creme|Ravioli		produce	loose	common	Süßkartoffeln（地瓜）	Hokkaido 皮可吃、口感鬆甜；秋冬最多	llm
+sweet_potato	Süßkartoffeln	Süßkartoffeln|Süßkartoffel	Pommes|Chips|Püree|Fries		produce	loose	common	Hokkaido-Kürbis（南瓜）	多是橘肉品種，比台灣地瓜軟、水分多	llm
+lemon	Zitronen	Zitronen|Zitronen Netz	Saft|Konzentrat|Limonade|Tee|Aroma|Kuchen		produce	pack	common	Limetten（萊姆）		llm
+celery	Staudensellerie	Staudensellerie|Stangensellerie	Salz|Saft|Suppengrün	Knollensellerie=根芹菜（大圓根，不是西洋芹）	produce	loose	common		只寫 Sellerie 常指根芹菜；認明 Stauden-	llm
+eggs	Eier	Eier Bodenhaltung|Freilandeier|Eier	gekocht|gefärbt|Wachtel|Schoko|Likör|Salat	Bunte Eier=已煮熟的彩色蛋（不是生蛋）	chilled	pack	common		多放常溫貨架；彩色蛋是熟的	llm
+tofu	Tofu Natur	Tofu Natur|Tofu	geräuchert|mariniert|Kräuter|Würstchen|Nuggets|Basilikum	Räuchertofu=煙燻豆腐（不是板豆腐）|Seidentofu=嫩豆腐（不是板豆腐）	chilled	pack	common		冷藏區常見；德國豆腐偏硬，亞洲超市的較像台式	llm
+silken_tofu	Seidentofu	Seidentofu|Silken Tofu	geräuchert|Dessert		asian	pack	some	Tofu Natur（板豆腐，口感差很多）	常溫盒裝在 Asia 貨架；也有冷藏的	llm
+milk	Frische Vollmilch	Frische Vollmilch|Vollmilch 3,5%|H-Milch	Kakao|Schoko|Hafer|Mandel|Soja|Kaffee	Buttermilch=酪乳（發酵酸味，不是牛奶）|Kondensmilch=罐裝濃縮奶（咖啡用）	chilled	pack	common	H-Milch（保久乳，常溫貨架）	鮮奶在冷藏櫃；H-Milch 常溫可久放	llm
+butter	Butter	Süßrahmbutter|Deutsche Markenbutter|Butter	Kräuter|Knoblauch|Streichfett|Brezel|Keks|Kuchen	Butterschmalz=澄清奶油（純脂肪，不是一般奶油）|Margarine=植物性人造奶油	chilled	pack	common	Rapsöl（芥花油）	德國奶油預設無鹽；有鹽的寫 gesalzen	llm
+cream	Kochsahne	Kochsahne|Schlagsahne|Sahne	Kräuter|vegan|Pudding|Eis	Saure Sahne=酸奶油（發酵酸味，不是鮮奶油）|Sprühsahne=噴式打發鮮奶油|Kaffeesahne=咖啡用濃縮奶（不是鮮奶油）	chilled	pack	common	Schlagsahne（30% 鮮奶油，最常見）	Kochsahne 約 15%、耐煮；Schlagsahne 也能煮	llm
+rice_short	Sushi Reis	Sushi Reis|Sushireis|Milchreis	Dessert|Zimt|Kirsch|Vanille|Becher		dry	pack	common	Milchreis（圓粒米，便宜）	Milchreis 生米可代台灣米；冷藏杯裝的是甜點	llm
+rice_long	Langkornreis	Langkornreis|Jasminreis|Basmatireis	Kochbeutel|Express|Mikrowelle|Milchreis|parboiled		dry	pack	common	Jasminreis（泰國香米）	Kochbeutel 是水煮袋裝；parboiled 較硬不黏	llm
+pasta	Spaghetti	Spaghetti|Penne|Fusilli	Sauce|Bolognese|Dose|Fertig		dry	pack	common			llm
+noodles_asian	Mie-Nudeln	Mie Nudeln|Mie-Nudeln|Ramen Nudeln	Instant|Suppe|Snack|Cup|Geschmack		asian	pack	common	Spaghetti（義大利麵）	Mie-Nudeln 是中式雞蛋麵，Asia 貨架常見	llm
+rice_noodles	Reisnudeln	Reisnudeln|Reis Vermicelli	Instant|Suppe|Snack|Cup|Salat	Glasnudeln=冬粉（綠豆或豌豆澱粉，不是米粉）	asian	pack	common		細的炒米粉、寬的做河粉	llm
+flour	Weizenmehl Type 405	Weizenmehl Type 405|Weizenmehl Type 550|Weizenmehl	Dinkel|Vollkorn|Roggen|Backmischung|Pizza		dry	pack	common	Dinkelmehl Type 630（斯佩爾特小麥粉）	405 一般用途；做水餃、麵條選 Type 550	llm
+cornstarch	Speisestärke	Speisestärke|Maisstärke	Pudding|Soßenbinder|Saucenbinder	Maismehl=黃色玉米粉（粗，不能勾芡）|Maisgrieß=玉米粗粒（Polenta，不能勾芡）|Polenta=玉米粗粒（不能勾芡）	dry	pack	common	Kartoffelstärke（馬鈴薯澱粉，最接近太白粉）	在烘焙區 (Backzutaten)；勾芡、醃肉都用它	llm
+bread	Toastbrot	Toastbrot|Buttertoast|Sandwichtoast	Vollkorn|Roggen|Dinkel|Zwieback		bakery	pack	common		包裝吐司在麵包貨架	llm
+lentils	Tellerlinsen	Tellerlinsen|Linsen|Rote Linsen	Eintopf|Suppe|Chips|Nudeln|Pasta|Mehl		dry	pack	common	Kichererbsen（鷹嘴豆）	乾的最便宜；罐頭的已煮熟	llm
+chickpeas	Kichererbsen	Kichererbsen|Kichererbsen Dose	Hummus|Mehl|Snack|Chips|Nudeln|Pasta|geröstet		dry	pack	common	Tellerlinsen（扁豆）	罐頭的已煮熟，開罐即用	llm
+canned_tomato	Gehackte Tomaten	Gehackte Tomaten|Stückige Tomaten|Passierte Tomaten	Kräuter|Knoblauch|Basilikum|Chili|Ketchup|Sauce	Tomatenmark=濃縮番茄糊（很濃，少量用）	dry	pack	common	Passierte Tomaten（番茄泥）	罐裝或紙盒裝；Passierte 是細泥	llm
+dumpling_wrappers	Gyoza-Teigblätter	Gyoza Teigblätter|Teigblätter für Dumplings|Wan Tan Teigblätter	Frühlingsrollen|Filo|Strudel	Blätterteig=千層酥皮（不是餃子皮）	frozen	pack	asian_shop	Weizenmehl Type 550（自己擀皮）	一般超市幾乎沒有；亞洲超市冷凍櫃	llm
+soy_sauce	Sojasauce	Sojasauce|Soja Sauce|Sojasoße	süß|Teriyaki|Wok|Chili|Knoblauch	Ketjap=印尼甜醬油（很甜很稠）	asian	pack	common		多在 Asia 貨架；süß 是甜醬油別拿	llm
+oyster_sauce	Austernsauce	Austernsauce|Austern Sauce|Oyster Sauce			asian	pack	some	Sojasauce + Zucker（醬油加糖，只是頂替）	較大的 REWE、Edeka、Kaufland 有	llm
+sesame_oil	Sesamöl geröstet	Sesamöl geröstet|geröstetes Sesamöl|Sesamöl	ungeröstet|Samen		asian	pack	some		油品區的 Sesamöl 多是冷壓淡色；要找 geröstet	llm
+rice_wine	Reiswein	Reiswein|Rice Cooking Wine	Essig	Reisessig=米醋（不是米酒）	asian	pack	asian_shop	Sherry Fino（不甜雪莉酒，最接近）	台式米酒要去亞洲超市	llm
+shaoxing_wine	Shaoxing-Reiswein	Shaoxing|Shao Hsing|Shaoxing Reiswein	Essig		asian	pack	asian_shop	Sherry Medium（半甜雪莉酒）		llm
+black_vinegar	Chinkiang-Essig	Chinkiang|Chinkiang Essig|schwarzer Reisessig		Balsamico=義式巴薩米克醋（偏甜）	asian	pack	asian_shop	Rotweinessig + Sojasauce + Zucker（只是頂替）		llm
+rice_vinegar	Reisessig	Reisessig	Sushi|gewürzt|Wein|Balsamico	Essenz=25% 醋精（要大量稀釋）|Reiswein=米酒（不是醋）	asian	pack	some	Branntweinessig（白醋，酸度相近）	Asia 貨架；台式白醋用 Branntweinessig 也很接近	llm
+fish_sauce	Fischsauce	Fischsauce|Fish Sauce|Nam Pla			asian	pack	some		Asia 貨架常有；沒有替代	llm
+doubanjiang	Doubanjiang	Doubanjiang|Toban Djan|Chili Bean Sauce			asian	pack	asian_shop		沒有替代	llm
+sichuan_pepper	Szechuan-Pfeffer	Szechuan Pfeffer|Sichuanpfeffer|Szechuanpfeffer			asian	pack	asian_shop		亞洲超市找「花椒」；沒有替代	llm
+star_anise	Sternanis	Sternanis|Sternanis ganz	Tee|Likör		sauces	pack	common		香料架；只寫 Anis（無 Stern）是洋茴香籽	llm
+five_spice	5 Gewürze Pulver	5 Gewürze|Fünf Gewürze Pulver|Five Spice			asian	pack	some	Sternanis + Zimt（八角加肉桂，只是頂替）	部分超市的香料架或 Asia 貨架有	llm
+miso	Miso Paste	Miso Paste|Misopaste|Miso	Suppe|Instant|Ramen		asian	pack	some	Sojasauce（醬油，沒有發酵香）	Asia 貨架或冷藏區；有機店也常有	llm
+gochujang	Gochujang	Gochujang|koreanische Chilipaste			asian	pack	some		部分 REWE、Edeka 有；亞洲超市一定有	llm
+mirin	Mirin	Mirin			asian	pack	some	Sherry Fino + Zucker（雪莉酒加糖）		llm
+curry_roux	Japanisches Curry	Japanisches Curry|Golden Curry|Curry Würfel	Pulver|gemahlen|Ketchup|Wurst|Noodles|Cup|Suppe	Paste=泰式／印度咖哩醬（不是日式咖哩塊）	asian	pack	asian_shop		一般超市的 Curry 多是咖哩粉或泰式咖哩醬	llm
+kimchi	Kimchi	Kimchi	Nudeln|Ramen|Chips|Sauce		chilled	pack	some	Chinakohl + Gochujang（自己醃）	冷藏區；亞洲超市更多更便宜	llm
+frozen_dumplings	Gyoza	Gyoza|Dumplings|Dim Sum			frozen	pack	some	Maultaschen（德式方形大麵餃，可煎可煮）	超市多是日式煎餃 Gyoza；水餃去亞洲超市	llm
+sugar	Zucker	Zucker|Weißzucker|Raffinade	Vanille|Hagel|Kandis	Gelierzucker=果醬用糖（含果膠，不能代砂糖）|Puderzucker=糖粉	dry	pack	common		烘焙區；Gelierzucker 看起來一樣，別拿錯	llm
+salt	Jodsalz	Jodsalz|Speisesalz|Meersalz	Kräuter|Gewürz|Knoblauch|Sellerie|Grill|Pommes	Pökelsalz=醃肉用亞硝酸鹽（不能當食鹽）	dry	pack	common		德國食鹽多加碘 (Jodsalz)，一般用就好	llm
+black_pepper	Pfeffer schwarz gemahlen	Pfeffer schwarz gemahlen|Pfeffer schwarz|schwarzer Pfeffer	Sauce|Salami|Steak|Rahm		sauces	pack	common			llm
+white_pepper	Pfeffer weiß gemahlen	Pfeffer weiß gemahlen|weißer Pfeffer	Sauce|Rahm		sauces	pack	common	Pfeffer schwarz gemahlen（黑胡椒）	香料架常見	llm
+olive_oil	Olivenöl	Natives Olivenöl Extra|Olivenöl	Thunfisch|Sardinen|Spray|Kräuter|Chili|Knoblauch		sauces	pack	common	Rapsöl（芥花油，德國最常見的炒菜油）	多是 Extra 級；熱炒改用 Rapsöl	llm
+sunflower_oil	Sonnenblumenöl	Sonnenblumenöl	Kerne|Margarine|Spray		sauces	pack	common	Rapsöl（芥花油）	便宜，炒菜好用	llm
+chicken_stock	Hühnerbrühe	Hühnerbrühe|Hühnerbouillon|Hühnerfond	Nudel|Suppe|Einlage|Sternchen		dry	pack	common	Gemüsebrühe（蔬菜高湯粉）	多是顆粒罐裝或 Brühwürfel；Fond 是液態	llm
+paprika	Paprika edelsüß	Paprika edelsüß|Paprikapulver|Paprika geräuchert	Chips|Mark|Creme|Schote|Salami|Mix		sauces	pack	common		edelsüß 甜、rosenscharf 辣、geräuchert 煙燻	llm
+honey	Honig	Blütenhonig|Honig	Senf|Bonbon|Dressing		dry	pack	common		flüssig 是液態；cremig 是乳霜狀	llm
+sesame_seeds	Sesam	Sesam geschält|Sesam|Sesamsaat	Öl|Riegel|Krokant|Brötchen|schwarz|Paste		dry	pack	common		烘焙區或堅果區；要自己乾鍋炒香	llm

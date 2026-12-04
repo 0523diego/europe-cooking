@@ -104,8 +104,10 @@ class Shop:
                             "other": "med", "off_country": "low"}[kind]
                     if not row:
                         conf = "low"
-                    it.update(conf=conf, src=name, pick=compact({k: top.get(k) for k in
-                              ("n", "b", "p", "sz", "ref", "img", "url", "promo")}))
+                    pick = {k: top.get(k) for k in ("n", "b", "p", "sz", "ref", "img", "url", "promo")}
+                    pick["sz"] = fmt.size_zh(pick["sz"]) if pick["sz"] else None
+                    pick["ref"] = fmt.unit_zh(pick["ref"]) if pick["ref"] else None
+                    it.update(conf=conf, src=name, pick=compact(pick))
                     if kind == "other":
                         it["via"] = src.ID
                     if not it.get("sec") and top.get("sec"):
@@ -139,6 +141,17 @@ class Shop:
             u["off"] = off.get_url(term, self.cc, self.chain_info.get("off_tag"))
             out.append(u)
         return out
+
+
+def to_html(res, shop):
+    """Fill assets/shopping-list.html with the result (checkboxes, photos, ask-staff card)."""
+    path = os.path.join(data.ROOT, "assets", "shopping-list.html")
+    with open(path, encoding="utf-8") as f:
+        page = f.read()
+    payload = dict(res, ask=shop.country.get("ask"),
+                   chain_name=shop.chain_info.get("name") or shop.chain)
+    blob = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
+    return page.replace("/*DATA*/null", blob)
 
 
 def cmd_chains(reg, cc):
@@ -193,7 +206,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--country", default="es")
     ap.add_argument("--chain")
-    ap.add_argument("--format", choices=["json", "md"], default="json")
+    ap.add_argument("--format", choices=["json", "md", "html"], default="json")
     ap.add_argument("--alts", type=int, default=2)
     ap.add_argument("--small-pack", action="store_true")
     ap.add_argument("--no-cache", action="store_true")
@@ -226,6 +239,9 @@ def main():
             all_failed = bool(out.get("errs")) and all(it.get("conf") == "none" for it in out["items"])
             if a.format == "md":
                 print(fmt.list_md(out))
+                out = None
+            elif a.format == "html":
+                print(to_html(out, shop))
                 out = None
             if all_failed:
                 exit_code = 2

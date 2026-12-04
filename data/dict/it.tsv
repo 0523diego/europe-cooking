@@ -1,0 +1,108 @@
+id	shelf	query	neg	trap	sec	sold	avail	sub	note	verified
+chicken_breast	Petto di pollo a fette	petto di pollo|fettine di petto di pollo|petto di pollo intero	impanato|panato|cotoletta|arrosto|tacchino	fesa di tacchino=火雞胸肉（包裝跟雞胸很像）	meat	pack	common	sovracosce di pollo（較嫩）	a fette 已切薄片，快炒最方便	llm
+chicken_thigh	Sovracosce di pollo disossate	sovracosce di pollo disossate|sovracoscia disossata|sovracosce di pollo	impanate|marinate|aromatizzate|arrosto		meat	pack	some	sovracosce di pollo（帶骨，自己去骨）	sovracoscia＝上腿；fuso＝小腿；coscia＝整隻腿	llm
+chicken_drumstick	Fusi di pollo	fusi di pollo|cosce di pollo	arrosto|marinati|impanati		meat	pack	common	sovracosce di pollo	便宜，適合滷、燉、烤	llm
+chicken_wing	Ali di pollo	ali di pollo|alette di pollo	piccanti|marinate|barbecue|impanate		meat	pack	common	fusi di pollo		llm
+whole_chicken	Pollo intero	pollo intero|pollo busto	arrosto|ripieno|spiedo		meat	pack	common	fusi di pollo	busto＝已去頭、腳、內臟的全雞	llm
+pork_loin	Lonza di maiale a fette	lonza di maiale|lonza di suino|braciole di maiale	stagionata|affumicata|impanata	lonzino=風乾醃漬里肌（冷盤，不能炒）	meat	pack	common	filetto di maiale（腰內肉，較貴較嫩）	標籤常寫 suino（豬）；braciole 是帶骨豬排	llm
+pork_belly	Pancia di maiale	pancia di maiale|pancetta fresca|pancetta di suino a fette	affumicata|stagionata|cubetti|arrotolata|tesa|dolce	cubetti di pancetta=醃漬培根丁（不是生五花）|pancetta arrotolata=捲狀醃漬五花（冷盤）|pancetta tesa=醃漬風乾五花（冷盤）	meat	pack	some	costine di maiale（燉滷可代）	認明 pancia 或 fresca；只寫 pancetta 多半是醃過的	llm
+pork_ribs	Costine di maiale	costine di maiale|puntine di maiale|costine di suino	marinate|barbecue|cotte|affumicate		meat	pack	common	pancia di maiale	各地也叫 puntine	llm
+pork_mince	Macinato di suino	macinato di suino|macinato di maiale|carne macinata di maiale	bovino|misto|pollo|tacchino		meat	pack	some	macinato misto（牛豬混合絞肉，最常見）	純豬絞肉不一定有；salsiccia 去腸衣可頂替（已調味）	llm
+beef_mince	Macinato di bovino	macinato di bovino|carne macinata di manzo|macinato scelto	suino|misto|pollo|tacchino		meat	pack	common	macinato misto	scelto 或 magro 較瘦	llm
+beef_steak	Bistecca di bovino adulto	bistecca di manzo|fettine di manzo|controfiletto	impanate|panate|macinato		meat	pack	common	lonza di maiale a fette	fettine 是薄切牛肉片，切條快炒	llm
+beef_stew	Spezzatino di bovino	spezzatino di manzo|spezzatino di bovino|muscolo di manzo	pronto|cotto|tacchino|pollo|suino		meat	pack	common	guancia di manzo（牛頰肉，燉煮很軟）	muscolo＝牛腱，紅燒、滷牛腱首選	llm
+bacon	Pancetta affumicata a fette	pancetta affumicata a fette|bacon a fette|pancetta affumicata a cubetti	tacchino|vegetale		chilled	pack	common	pancetta dolce a fette（不煙燻）	cubetti 是培根丁；dolce＝不煙燻	llm
+chorizo	Chorizo	chorizo|chorizo piccante	vegano|vegetale		chilled	pack	some	salame piccante（辣味莎樂美）	義大利較少見；燉菜可改用 salsiccia piccante	llm
+lamb	Agnello	costolette di agnello|cosciotto di agnello|spezzatino di agnello	impanate|marinate		meat	pack	some	spezzatino di bovino	復活節前後最多；castrato＝成年羊，羶味較重	llm
+ham_sliced	Prosciutto cotto	prosciutto cotto a fette|prosciutto cotto	crudo|speck|affumicato	prosciutto crudo=風乾生火腿（不是熟火腿片）|speck=煙燻生火腿	chilled	pack	common	fesa di tacchino a fette（火雞胸肉片）	要認明 cotto（熟）；crudo 是生火腿	llm
+salmon	Filetto di salmone	filetto di salmone|tranci di salmone|salmone fresco	affumicato|marinato|impanato	salmone affumicato=煙燻鮭魚（冷盤用，不能煎）	fish	pack	common	trota salmonata（鮭鱒，較便宜）	tranci＝切塊；冷凍 filetti 也很常見	llm
+cod	Filetti di merluzzo	filetti di merluzzo|merluzzo|filetti di merluzzo surgelati	impanati|panati|bastoncini|gratinati|pastellati	baccalà=鹽漬鱈魚（要先泡水去鹽）	frozen	pack	common	nasello（無鬚鱈）	多為冷凍；merluzzo d'Alaska 是較便宜的狹鱈	llm
+hake	Nasello	filetti di nasello|nasello	impanati|panati|bastoncini|pastellati		frozen	pack	common	filetti di merluzzo	魚櫃有時也叫 merluzzo；冷凍 filetti 最方便	llm
+shrimp	Code di gambero sgusciate	code di gambero|gamberetti sgusciati|mazzancolle	precotti|cotti|lessati|surimi|cocktail	gamberetti precotti=已煮熟的小蝦（再炒會老）	frozen	pack	common	mazzancolle（帶殼大蝦，自己剝）	冷凍最划算；認明 crudi（生）	llm
+squid	Anelli di calamaro	anelli di calamaro|calamari puliti|totani	impanati|pastellati|romana|fritti	anelli alla romana=裹粉炸魷魚圈	frozen	pack	common	seppie（花枝）	totani 是較便宜的魷魚，煮法一樣	llm
+mussels	Cozze	cozze|cozze fresche|cozze pulite	marinate|gratinate|sugo		fish	pack	common	vongole	網袋裝，回家要刷洗、拔掉足絲	llm
+clams	Vongole veraci	vongole veraci|vongole	sgusciate|sugo|conserva	sugo alle vongole=蛤蜊義大利麵醬（罐裝醬汁）	fish	pack	common	cozze	veraci 較大較貴；買回要泡鹽水吐沙	llm
+tuna_can	Tonno all'olio di oliva	tonno all'olio di oliva|tonno al naturale|tonno in scatola	insalata|salsa|crema		dry	pack	common	filetti di sgombro	常備品，拌飯拌沙拉	llm
+mackerel	Filetti di sgombro	filetti di sgombro|sgombro all'olio|sgombro	affumicato		dry	pack	common	sardine all'olio	罐頭最常見；新鮮 sgombro 在魚櫃	llm
+salted_cod	Baccalà	baccalà ammollato|baccalà|filetti di baccalà	mantecato	stoccafisso=未加鹽的鱈魚乾（要泡好幾天）	fish	pack	some	filetti di merluzzo	ammollato 已泡水去鹽；冬季、聖誕節前最多	llm
+sardines	Sardine	sardine|sarde|sardine all'olio	affumicate		fish	pack	some	sardine all'olio（罐頭）	新鮮的常在魚櫃，也叫 sarde；罐頭全年都有	llm
+green_onion	Cipollotti	cipollotti|cipollotto fresco|cipollotto	borettane|agrodolce|sottaceto	erba cipollina=細香蔥（很細，香草盒裝，只能撒點綴）|cipolline=小圓洋蔥（常是罐裝醃漬 borettane）|porro=韭蔥（粗，像洋蔥）	produce	pack	common	erba cipollina（當蔥花撒）	球莖比台灣蔥大；蔥綠切蔥花，球莖當洋蔥用	llm
+onion	Cipolle dorate	cipolle dorate|cipolle bianche|cipolle	borettane|agrodolce|fritte|croccanti|sottaceto	cipolline borettane=扁圓小洋蔥（常是罐裝醃漬）	produce	loose	common	cipolle rosse di Tropea（紅洋蔥，較甜）	dorate＝黃洋蔥，最泛用；網袋或散裝秤重	llm
+garlic	Aglio	aglio bianco|aglio|testa d'aglio	polvere|granulare|nero|liofilizzato|olio|crema	aglio nero=黑蒜	produce	pack	common	aglio in polvere（蒜粉，香氣差）	常是 2–3 顆的小網袋（retina）	llm
+ginger	Zenzero fresco	zenzero fresco|zenzero|radice di zenzero	polvere|macinato|candito|bevanda|shot|succo	zenzero candito=糖漬薑（零食）	produce	loose	common	zenzero in polvere（風味差很多）	蔬果區散裝秤重	llm
+tomato	Pomodori ramati	pomodori ramati|pomodori tondi|pomodori	pelati|passata|polpa|secchi|sugo|concentrato	pomodori secchi=日曬番茄乾（油漬或乾燥）	produce	loose	common	polpa di pomodoro（罐裝，煮醬用）	pomodorini 是小番茄；炒蛋用 ramati 即可	llm
+potato	Patate	patate|patate a pasta gialla|patate novelle	chips|fritte|purè|fiocchi|crocchette	patatine fritte=薯條或洋芋片	produce	pack	common	patate dolci	pasta gialla 煮不易散；pasta bianca 適合做泥	llm
+carrot	Carote	carote|carota	succo|purea		produce	pack	common	zucca		llm
+cabbage	Cavolo cappuccio	cavolo cappuccio bianco|cavolo cappuccio|verza	rosso|viola|crauti	cavolo nero=托斯卡尼黑葉甘藍（不結球）|cavolo cappuccio rosso=紫甘藍|crauti=德式酸菜	produce	loose	common	verza（皺葉甘藍，炒煮都行）	最接近高麗菜；verza 葉較皺較軟	llm
+napa_cabbage	Cavolo cinese	cavolo cinese|napa			produce	loose	some	verza	大型分店才有；亞洲超市一定有	llm
+bok_choy	Pak choi	pak choi|pak choy|bok choy			produce	pack	some	bietole（牛皮菜）	時有時無；亞洲超市較穩定	llm
+spinach	Spinaci	spinaci freschi|spinaci novelli|spinaci surgelati	ricotta|crema|panati|sformato|torta		produce	pack	common	bietole	冷凍葉菠菜便宜；novelli 嫩葉一炒縮很多	llm
+broccoli	Broccoli	broccoli|broccolo	crema|vellutata|gratinati	cime di rapa=蕪菁菜心（帶苦味，不是綠花椰）	produce	loose	common	cavolo romanesco（寶塔花椰菜）		llm
+cauliflower	Cavolfiore	cavolfiore|cavolfiore bianco	gratinato|vellutata		produce	loose	common	broccoli		llm
+bell_pepper	Peperoni rossi	peperoni rossi|peperoni|peperoni misti	grigliati|sott'olio|ripieni|agrodolce|arrostiti	peperoncino=辣椒（會辣，不是甜椒）	produce	loose	common	peperoni gialli（黃甜椒）	peperone 甜椒、peperoncino 辣椒，別拿錯	llm
+green_pepper	Peperoni verdi	peperoni verdi|peperone verde	grigliati|sott'olio|ripieni	peperoncino=辣椒（會辣）	produce	loose	some	friggitelli（細長小青椒，不辣）	綠甜椒比紅、黃少見	llm
+eggplant	Melanzane	melanzane|melanzana lunga|melanzane viola	grigliate|sott'olio|impanate|parmigiana|sottaceto		produce	loose	common	zucchine	lunga 長條型較接近台灣茄子	llm
+zucchini	Zucchine	zucchine|zucchine verdi	grigliate|trifolate|spaghetti|impanate	zucca=南瓜（不是櫛瓜）	produce	loose	common	melanzane		llm
+cucumber	Cetrioli	cetrioli|cetriolo	sottaceto|aceto|sottaceti	cetriolini=醃漬小黃瓜（罐裝）	produce	loose	common		義大利的較粗、籽多，涼拌可去籽	llm
+mushroom	Funghi champignon	funghi champignon|champignon affettati|champignon	trifolati|sott'olio|crema	funghi trifolati=已調味炒熟的蘑菇（罐頭或冷凍）	produce	pack	common	funghi pleurotus（蠔菇）	affettati＝已切片	llm
+shiitake	Funghi shiitake	funghi shiitake|shiitake freschi|shiitake	secchi|essiccati|polvere		produce	pack	some	champignon portobello（大朵棕蘑菇）	大型超市菇類區偶有	llm
+dried_shiitake	Funghi shiitake secchi	shiitake secchi|funghi shiitake essiccati|funghi shiitake			asian	pack	asian_shop	funghi porcini secchi（乾牛肝菌，很香但風味不同）	義大利超市的乾菇多是 porcini	llm
+bean_sprouts	Germogli di soia	germogli di soia|germogli di soia freschi			produce	pack	some		標 soia 其實多是綠豆芽；新鮮的亞洲超市較穩	llm
+leek	Porri	porri|porro	crema|vellutata|zuppa		produce	loose	common	cipolle dorate	粗、偏洋蔥味；煮湯燉菜用，當青蔥只能勉強	llm
+chili	Peperoncino fresco	peperoncino fresco|peperoncini piccanti|peperoncino	secco|polvere|frantumato|olio|ripieni|sott'olio	peperoncini ripieni=罐裝鑲餡辣椒	produce	pack	common	peperoncino secco（乾辣椒）	乾辣椒、辣椒碎在香料區更常見	llm
+cilantro	Coriandolo fresco	coriandolo fresco|coriandolo	semi|polvere|macinato	prezzemolo=巴西里（葉形很像，香味完全不同）	produce	pack	some	prezzemolo（香味不同，只能點綴）	香草小盒裝，不是每家都有	llm
+basil	Basilico	basilico fresco|basilico in vaso|basilico	pesto|secco|essiccato|salsa|sugo		produce	pack	common		義式甜羅勒，不是九層塔；盆栽放窗台可一直摘	llm
+thai_basil	Basilico thai	basilico thai|thai basil|basilico thailandese		basilico genovese=義式甜羅勒（不是九層塔）	produce	pack	asian_shop		一般超市沒有；沒有替代	llm
+lettuce	Lattuga	lattuga iceberg|lattuga romana|lattuga			produce	loose	common		炒生菜選 iceberg 或 romana	llm
+daikon	Daikon	daikon|ravanello daikon		ravanelli=櫻桃蘿蔔（小紅蘿蔔，不是白蘿蔔）|rafano=辣根（嗆辣，不是白蘿蔔）	produce	loose	asian_shop	rape bianche（蕪菁，口感接近）	部分大型超市偶有	llm
+corn	Mais dolce	mais dolce|mais in chicchi|pannocchie di mais	farina|popcorn|gallette|fiocchi|polenta|tortillas		dry	pack	common		也有真空包裝的熟玉米棒（pannocchie）	llm
+pumpkin	Zucca	zucca delica|zucca a cubetti|zucca	crema|vellutata|semi|ravioli|tortelli	zucchine=櫛瓜（不是南瓜）	produce	loose	common	patate dolci	秋冬最多；delica 品種最像台灣栗子南瓜	llm
+sweet_potato	Patate dolci	patate dolci|patata americana|batata	chips|fritte|purè		produce	loose	common	zucca	多是橘肉品種，比台灣地瓜濕軟	llm
+lemon	Limoni	limoni|limone	succo|bevanda|aroma|limoncello|candito		produce	loose	common	lime	non trattati＝未上蠟，皮可以用	llm
+celery	Sedano	sedano|sedano verde|coste di sedano	succo	sedano rapa=根芹菜（球根，不是西洋芹）	produce	pack	common			llm
+eggs	Uova fresche	uova fresche|uova medie|uova grandi	quaglia|cioccolato|pasqua|pasta	uova di quaglia=鵪鶉蛋	chilled	pack	common		多放常溫貨架，在乳製品區附近	llm
+tofu	Tofu al naturale	tofu al naturale|tofu naturale|tofu	affumicato|erbe|marinato|aromatizzato|burger|piastra|setoso|vellutato	tofu affumicato=煙燻豆腐	chilled	pack	common		在冷藏素食區（vegetariano／vegano）	llm
+silken_tofu	Tofu setoso	tofu setoso|tofu vellutato|silken tofu	affumicato		chilled	pack	asian_shop	tofu al naturale	也叫 tofu vellutato、tofu seta；有機店偶有	llm
+milk	Latte fresco intero	latte fresco intero|latte parzialmente scremato|latte intero	soia|riso|mandorla|avena|condensato|cacao|cioccolato	latte condensato=煉乳	chilled	pack	common		fresco 冷藏、效期短；UHT 常溫可放很久	llm
+butter	Burro	burro	margarina|arachidi|cacao|vegetale	burro di arachidi=花生醬|margarina=植物性乳瑪琳	chilled	pack	common	olio di oliva	義大利奶油預設無鹽；有鹽的會寫 salato	llm
+cream	Panna da cucina	panna da cucina|panna fresca|panna liquida	spray|montata|vegetale|acida|cacao	panna spray=噴式鮮奶油|panna vegetale=植物性鮮奶油（不是動物性）|panna acida=酸奶油	chilled	pack	common		da cucina 較稠、保久；fresca 較接近動物性鮮奶油	llm
+rice_short	Riso originario	riso originario|riso per sushi|riso tondo	gallette|soffiato|pronto|integrale|venere|basmati		dry	pack	common	riso Arborio（燉飯米，煮白飯口感不同）	originario 短圓粒最像蓬萊米；Arborio 是燉飯米	llm
+rice_long	Riso basmati	riso basmati|riso thai|riso jasmine	pronto|integrale|microonde|gallette|soffiato		dry	pack	common	riso parboiled（不黏，口感較硬）		llm
+pasta	Spaghetti	spaghetti|penne rigate|pasta di semola di grano duro	ripieni|ripiena		dry	pack	common			llm
+noodles_asian	Noodles all'uovo	noodles all'uovo|noodles di grano|ramen	istantanei|gusto|pollo|manzo|cup	spaghetti di soia=冬粉（綠豆粉絲，不是麵條）	asian	pack	some	tagliolini all'uovo（細雞蛋麵，口感接近）	在異國食品區（etnico）	llm
+rice_noodles	Spaghetti di riso	spaghetti di riso|vermicelli di riso|noodles di riso	mais|integrali|quinoa		asian	pack	some		義式無麩質米麵也叫這名，認明亞洲包裝	llm
+flour	Farina 00	farina 00|farina di grano tenero tipo 00|farina 0	mais|integrale|riso|ceci|farro|autolievitante	semola di grano duro=硬粒小麥粉（偏黃偏粗，做義大利麵用）	dry	pack	common		00 最細最通用；做包子麵條可混 manitoba（高筋）	llm
+cornstarch	Amido di mais	amido di mais|maizena|fecola di patate		farina di mais=黃色玉米粉（煮 polenta 用，不能勾芡）|polenta=玉米糊粉（不能勾芡）	dry	pack	common	fecola di patate（馬鈴薯澱粉，最接近太白粉）	在烘焙材料區，跟麵粉、泡打粉放一起	llm
+bread	Pan carrè	pan carrè|pancarrè|pan bauletto	grattugiato|tostato|biscottate	pane grattugiato=麵包粉	bakery	pack	common		bauletto 較像台灣吐司	llm
+lentils	Lenticchie	lenticchie secche|lenticchie|lenticchie lessate	pasta|farina|zuppa|chips|vellutata		dry	pack	common	ceci	乾的最便宜；lessate 是煮好的罐頭	llm
+chickpeas	Ceci	ceci lessati|ceci secchi|ceci	farina|pasta|hummus|chips|crema		dry	pack	common	lenticchie	乾的要泡一晚；lessati 開罐即食	llm
+canned_tomato	Polpa di pomodoro	polpa di pomodoro|pomodori pelati|passata di pomodoro	ketchup|pronto|arrabbiata|ragù	sugo=已調味的番茄義大利麵醬	dry	pack	common	pomodori ramati	polpa 碎塊；pelati 整顆；passata 細泥	llm
+dumpling_wrappers	Pasta per ravioli cinesi	pasta per ravioli cinesi|gyoza|dumpling wrappers		pasta sfoglia=千層酥皮（不是餃子皮）	frozen	pack	asian_shop	farina 00（加水自己揉、擀）	一般超市幾乎沒有；中國超市冷凍櫃	llm
+soy_sauce	Salsa di soia	salsa di soia|tamari	teriyaki|dolce|agrodolce	salsa teriyaki=照燒醬（甜）	asian	pack	common		在異國食品區（etnico）；tamari 是無麩質醬油	llm
+oyster_sauce	Salsa di ostriche	salsa di ostriche|oyster sauce			asian	pack	asian_shop	salsa di soia + zucchero（只是頂替）		llm
+sesame_oil	Olio di sesamo tostato	olio di sesamo tostato|olio di sesamo			asian	pack	some		認明 tostato（深色）；淡色冷壓的沒有麻油香	llm
+rice_wine	Vino di riso	vino di riso|vino di riso cinese			asian	pack	asian_shop	vino bianco secco（不甜白酒，頂替）		llm
+shaoxing_wine	Vino di Shaoxing	vino shaoxing|vino di riso shaoxing			asian	pack	asian_shop	Marsala secco（不甜馬沙拉酒）		llm
+black_vinegar	Aceto nero cinese	aceto nero|aceto di chinkiang	balsamico	aceto balsamico=巴薩米克醋（偏甜，不是烏醋）	asian	pack	asian_shop	aceto di vino rosso + salsa di soia（頂替）		llm
+rice_vinegar	Aceto di riso	aceto di riso			asian	pack	some	aceto di vino bianco（白酒醋）	義大利超市的醋多是葡萄酒醋或蘋果醋	llm
+fish_sauce	Salsa di pesce	salsa di pesce|nam pla|fish sauce			asian	pack	asian_shop	colatura di alici（義大利鯷魚露，很接近）	colatura 在部分超市的精選食材區	llm
+doubanjiang	Doubanjiang	doubanjiang|broad bean paste|chili bean sauce			asian	pack	asian_shop		沒有替代	llm
+sichuan_pepper	Pepe di Sichuan	pepe di sichuan|pepe sichuan		pepe rosa=粉紅胡椒（不是花椒）	asian	pack	asian_shop		沒有替代	llm
+star_anise	Anice stellato	anice stellato|badiana		semi di anice=洋茴香籽（不是八角）	sauces	pack	some		香料區	llm
+five_spice	Cinque spezie	cinque spezie|five spice			asian	pack	asian_shop			llm
+miso	Miso	pasta di miso|miso di riso|miso	zuppa|istantanea|brodo|bustine		asian	pack	some		有機（bio）或素食區較常見	llm
+gochujang	Gochujang	gochujang			asian	pack	asian_shop			llm
+mirin	Mirin	mirin			asian	pack	some	vino bianco + zucchero（頂替）		llm
+curry_roux	Curry giapponese	curry giapponese|golden curry|japanese curry	polvere	curry in polvere=印度式咖哩粉（不是咖哩塊）	asian	pack	asian_shop			llm
+kimchi	Kimchi	kimchi			chilled	pack	some		大城市超市偶有；亞洲超市穩定有	llm
+frozen_dumplings	Gyoza	gyoza|ravioli cinesi|ravioli al vapore	ricotta|tortellini|burro		frozen	pack	some		中式餃子叫 ravioli cinesi；單搜 ravioli 會出義式餃	llm
+sugar	Zucchero semolato	zucchero semolato|zucchero bianco|zucchero	velo|vanigliato|bustine	zucchero a velo=糖粉	dry	pack	common			llm
+salt	Sale fino	sale fino|sale marino fino|sale iodato	grosso|aromatizzato	sale grosso=粗鹽（煮義大利麵水用）	dry	pack	common			llm
+black_pepper	Pepe nero macinato	pepe nero macinato|pepe nero			sauces	pack	common			llm
+white_pepper	Pepe bianco macinato	pepe bianco macinato|pepe bianco			sauces	pack	some	pepe nero macinato		llm
+olive_oil	Olio di oliva	olio di oliva|olio extravergine di oliva	spray|aromatizzato|peperoncino|tartufo|aglio		sauces	pack	common	olio di semi di girasole	extravergine 涼拌；高溫炒炸用 olio di oliva	llm
+sunflower_oil	Olio di semi di girasole	olio di semi di girasole|olio di girasole|olio di semi vari			sauces	pack	common	olio di semi di arachide（花生油，適合快炒）		llm
+chicken_stock	Dado di pollo	dado di pollo|brodo di pollo granulare|brodo di pollo	manzo|vegetale|verdure|funghi|pesce		dry	pack	common		dado＝湯塊；brodo pronto 是盒裝現成高湯	llm
+paprika	Paprika dolce	paprika dolce|paprika affumicata|paprika		peperoncino in polvere=辣椒粉（很辣，不是紅椒粉）	sauces	pack	common		dolce 甜、affumicata 煙燻、piccante 辣	llm
+honey	Miele millefiori	miele millefiori|miele di acacia|miele	caramelle|yogurt|cereali		dry	pack	common		millefiori 是百花蜜；acacia 較淡	llm
+sesame_seeds	Semi di sesamo	semi di sesamo|sesamo	olio|barrette|croccante|crema		dry	pack	common		常在堅果或烘焙材料區	llm

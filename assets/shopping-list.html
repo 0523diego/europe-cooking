@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>採買清單</title>
+<style>
+  :root { --bg:#fbfaf7; --card:#fff; --ink:#1d1d1b; --mute:#6b6a66; --line:#e7e4dc; --ok:#2f7d4f; --warn:#b3261e; --accent:#2a5bd7; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#151513; --card:#1f1f1c; --ink:#efede7; --mute:#a3a19a; --line:#33322e; --ok:#6cc08b; --warn:#ff8a80; --accent:#8fb0ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.45 -apple-system, "PingFang TC", "Noto Sans TC", system-ui, sans-serif; }
+  header { position:sticky; top:0; z-index:2; background:var(--bg); border-bottom:1px solid var(--line); padding:12px 16px; }
+  header h1 { font-size:18px; margin:0; }
+  header .meta { color:var(--mute); font-size:13px; margin-top:2px; }
+  .progress { height:4px; background:var(--line); border-radius:2px; margin-top:8px; overflow:hidden; }
+  .progress i { display:block; height:100%; width:0; background:var(--ok); transition:width .2s; }
+  main { padding:8px 12px 40px; max-width:640px; margin:0 auto; }
+  h2 { font-size:14px; color:var(--mute); margin:18px 4px 6px; letter-spacing:.02em; }
+  .item { display:grid; grid-template-columns:28px 64px 1fr; gap:10px; align-items:start; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:10px; margin:8px 0; }
+  .item.done { opacity:.45; }
+  .item.done .shelf { text-decoration:line-through; }
+  input[type=checkbox] { width:24px; height:24px; margin:4px 0 0; accent-color:var(--ok); }
+  .thumb { width:64px; height:64px; border-radius:8px; object-fit:cover; background:var(--line); border:0; padding:0; cursor:zoom-in; }
+  .thumb.none { display:flex; align-items:center; justify-content:center; color:var(--mute); font-size:11px; text-align:center; cursor:default; }
+  .shelf { font-weight:700; font-size:17px; }
+  .conf { font-size:12px; color:var(--mute); margin-left:6px; font-weight:400; }
+  .conf.high { color:var(--ok); }
+  .line { color:var(--mute); font-size:14px; }
+  .trap { color:var(--warn); font-size:14px; margin-top:4px; }
+  .sub { font-size:14px; margin-top:2px; }
+  .actions { margin-top:6px; display:flex; gap:12px; flex-wrap:wrap; }
+  .actions a, .actions button { font-size:14px; color:var(--accent); background:none; border:0; padding:0; cursor:pointer; text-decoration:none; }
+  footer { color:var(--mute); font-size:13px; margin:16px 4px; }
+  .overlay { position:fixed; inset:0; background:rgba(0,0,0,.94); display:none; align-items:center; justify-content:center; flex-direction:column; z-index:5; padding:24px; }
+  .overlay.show { display:flex; }
+  .overlay img { max-width:100%; max-height:70vh; border-radius:12px; background:#fff; }
+  .overlay .big { color:#fff; font-size:34px; line-height:1.3; text-align:center; font-weight:700; }
+  .overlay .small { color:#ddd; font-size:16px; margin-top:16px; text-align:center; }
+  .overlay a { color:#9cc0ff; margin-top:16px; font-size:16px; }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">採買清單</h1>
+  <div class="meta" id="meta"></div>
+  <div class="progress"><i id="bar"></i></div>
+</header>
+<main id="list"></main>
+<div class="overlay" id="overlay" role="dialog" aria-modal="true"></div>
+<script>
+/* Data comes from `shop.py ... list --format html`, or is pasted here by the model:
+   {cc, chain, chain_name, ask: "Entschuldigung, wo finde ich {x}?", items:[{q, zh, shelf, sec, conf,
+    pick:{n,b,p,sz,img,url}, ref_img, trap:[[local, zh]], sub, avail}]} */
+const LIST = /*DATA*/null;
+
+const SEC = [["produce","蔬果"],["meat","肉類"],["fish","海鮮"],["chilled","冷藏"],["bakery","麵包"],
+  ["dry","乾貨・罐頭"],["sauces","調味料"],["asian","亞洲食材"],["frozen","冷凍（最後拿）"],["?","其他"]];
+const CONF = {high:"✓店內實品", med:"≈參考商品", low:"?不確定，請看照片確認", none:"?只有名稱"};
+const done = new Set();   // in-memory only (no localStorage in artifacts)
+
+function el(tag, attrs = {}, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "class") n.className = v; else if (k.startsWith("on")) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v);
+  }
+  for (const k of kids) if (k != null) n.append(k);
+  return n;
+}
+function money(p) { return typeof p === "number" ? "€" + p.toFixed(2) : null; }
+
+function overlay(...kids) {
+  const o = document.getElementById("overlay");
+  o.replaceChildren(...kids);
+  o.classList.add("show");
+  o.onclick = (e) => { if (e.target === o || e.target.tagName === "IMG") o.classList.remove("show"); };
+}
+
+function render() {
+  const data = LIST || {items: []};
+  document.getElementById("title").textContent = "採買清單" + (data.chain_name ? "・" + data.chain_name : "");
+  const list = document.getElementById("list");
+  list.replaceChildren();
+  const groups = {};
+  data.items.forEach((it, i) => { (groups[it.sec || "?"] ||= []).push([it, i]); });
+  for (const [sec, label] of SEC) {
+    if (!groups[sec]) continue;
+    list.append(el("h2", {}, label));
+    for (const [it, i] of groups[sec]) list.append(card(it, i, data));
+  }
+  const total = data.items.filter(it => it.conf === "high" && typeof it.pick?.p === "number")
+    .reduce((s, it) => s + it.pick.p, 0);
+  list.append(el("footer", {}, total ? `有即時價格的項目合計 €${total.toFixed(2)}（參考價，實際以店內為準）` : "價格以店內為準"));
+  update();
+}
+
+function card(it, i, data) {
+  const pk = it.pick || {};
+  const img = pk.img || it.ref_img;
+  const thumb = img
+    ? el("button", {class: "thumb", style: `background:url('${img}') center/cover`, "aria-label": "放大照片",
+        onclick: () => overlay(el("img", {src: img, alt: it.shelf || ""}),
+          el("div", {class: "small"}, pk.img ? (pk.n || "") : "參考照，非該店商品"),
+          pk.url ? el("a", {href: pk.url, target: "_blank", rel: "noopener"}, "開商品頁") : null)})
+    : el("div", {class: "thumb none"}, "沒有照片");
+  const box = el("input", {type: "checkbox", "aria-label": "已拿", onchange: (e) => {
+    e.target.checked ? done.add(i) : done.delete(i); update(); }});
+  const bits = [it.zh || it.q];
+  if (pk.n && pk.n !== it.shelf) bits.push(pk.n);
+  if (pk.sz) bits.push(pk.sz);
+  bits.push(money(pk.p) || "價格：店內為準");
+  const body = el("div", {},
+    el("div", {}, el("span", {class: "shelf"}, it.shelf || pk.n || it.q),
+      el("span", {class: "conf " + it.conf}, CONF[it.conf] || "")),
+    el("div", {class: "line"}, bits.join(" · ")),
+    it.trap?.length ? el("div", {class: "trap"}, "別拿：" + it.trap.map(([a, b]) => b ? `${a}＝${b}` : a).join("、")) : null,
+    it.sub ? el("div", {class: "sub"}, "找不到：" + it.sub) : null,
+    it.avail === "asian_shop" ? el("div", {class: "line"}, "一般超市少見，建議去亞洲超市") : null,
+    el("div", {class: "actions"},
+      data.ask ? el("button", {onclick: () => overlay(
+        el("div", {class: "big"}, data.ask.replace("{x}", it.shelf || it.q)),
+        el("div", {class: "small"}, `（給店員看：請問 ${it.zh || it.q} 在哪裡？）`))}, "問店員") : null,
+      pk.url ? el("a", {href: pk.url, target: "_blank", rel: "noopener"}, "商品頁") : null));
+  return el("div", {class: "item", "data-i": i}, box, thumb, body);
+}
+
+function update() {
+  const n = (LIST?.items || []).length;
+  document.getElementById("meta").textContent = `${done.size} / ${n} 已拿`;
+  document.getElementById("bar").style.width = n ? (100 * done.size / n) + "%" : "0";
+  document.querySelectorAll(".item").forEach(c => c.classList.toggle("done", done.has(+c.dataset.i)));
+}
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+id	shelf	query	neg	trap	sec	sold	avail	sub	note	verified
+chicken_breast	Peito de frango	peito de frango|bifes de peito de frango|filetes de peito de frango	panado|panados|recheado|assado|temperado|fumado	peru=火雞肉（不是雞肉）	meat	pack	common	coxa de frango desossada（較嫩）	便宜但容易柴；bifes 是切好的薄片，適合快炒	llm
+chicken_thigh	Coxa de frango desossada	coxa de frango desossada|coxas de frango desossadas|coxas de frango	temperada|temperadas|panada|assada|churrasco	coxinha=巴西炸雞肉可樂餅（零食，不是雞腿）|coxinhas=巴西炸雞肉可樂餅（零食，不是雞腿）	meat	pack	some	coxas de frango（帶骨，自己剔骨或多燉10分鐘）	去骨的不一定有；部位叫法因店而異，看包裝照片	llm
+chicken_drumstick	Pernas de frango	pernas de frango|perna de frango|coxas de frango	temperadas|panadas|assadas|churrasco	coxinha=巴西炸雞肉可樂餅（零食）|coxinhas=巴西炸雞肉可樂餅（零食）	meat	pack	common	coxas de frango	適合燉滷；perna com costa 是帶一塊背骨的全腿	llm
+chicken_wing	Asas de frango	asas de frango|asinhas de frango	temperadas|picantes|churrasco|panadas		meat	pack	common	pernas de frango		llm
+whole_chicken	Frango inteiro	frango inteiro|frango do campo	assado|churrasco|piri	galinha=老母雞（燉湯用，肉很硬）	meat	pack	common	pernas de frango	烤箱料理超值，一隻能吃兩三餐	llm
+pork_loin	Lombo de porco	lombo de porco|febras de porco|bifanas	fumado|assado|panado|recheado|temperado|marinado	lombo fumado=煙燻醃漬里肌（冷盤，不能炒）	meat	pack	common	cachaço de porco（梅花肉，較油嫩）	febras／bifanas 是切好的薄片，適合快炒	llm
+pork_belly	Entremeada de porco	entremeada de porco|entremeada|barriga de porco	fumada|marinada|temperada	toucinho fumado=煙燻醃製豬脂（培根類，不是生五花）	meat	pack	common	entrecosto de porco（燉滷可代）	認明 entremeada；台式滷肉、炒菜用	llm
+pork_ribs	Entrecosto de porco	entrecosto de porco|entrecosto	marinado|temperado|churrasco|assado	costeleta=帶骨豬排（不是肋排）|costeletas=帶骨豬排（不是肋排）	meat	pack	common	entremeada de porco	排骨找 entrecosto，不是 costeleta	llm
+pork_mince	Carne picada de porco	carne picada de porco	novilho|vaca|bovino|mista|frango|peru		meat	pack	common	carne picada mista（牛豬混合）	也可在 talho 請店員現絞	llm
+beef_mince	Carne picada de novilho	carne picada de novilho|carne picada de vaca|carne picada de bovino	porco|mista|frango|peru|hambúrguer|hambúrgueres		meat	pack	common	carne picada mista		llm
+beef_steak	Bifes de novilho	bifes de novilho|bife da vazia|bife de vaca	panado|panados|picada|peru|frango|porco		meat	pack	common	febras de porco（較便宜）	bife 泛指肉片，要認明 novilho 或 vaca	llm
+beef_stew	Novilho para estufar	novilho para estufar|carne para estufar|chambão de novilho	picada|bife|bifes|hambúrguer		meat	pack	common	acém de novilho（肩胛肉，適合燉）	燉牛肉、紅燒用；chambão 是牛腱	llm
+bacon	Bacon fatiado	bacon fatiado|bacon em cubos|bacon fumado	peru|frango|vegetal		chilled	pack	common	entremeada de porco（新鮮五花，自己煎）		llm
+chorizo	Chouriço	chouriço de carne|chouriço|chouriço fatiado	vegetariano|vegan|peru|frango	chouriço de sangue=血腸	chilled	pack	common	salpicão（煙燻里肌香腸）	葡式煙燻臘腸，可直接吃或煎，風味不同於西班牙 chorizo	llm
+lamb	Borrego	borrego|costeletas de borrego|perna de borrego	assado|temperado		meat	pack	some	cabrito（小山羊肉，台式羊肉爐多用山羊）	復活節前後最多	llm
+ham_sliced	Fiambre fatiado	fiambre da perna|fiambre fatiado|fiambre	peru|frango	presunto=風乾生火腿（不是熟火腿片）	chilled	pack	common	fiambre de peru（火雞肉片）	葡萄牙熟火腿叫 fiambre，presunto 是生火腿	llm
+salmon	Lombos de salmão	lombos de salmão|salmão fresco|postas de salmão	fumado|panado|patê	salmão fumado=煙燻鮭魚（冷盤用，不能煎）	fish	pack	common	pescada（無鬚鱈，較便宜）		llm
+cod	Bacalhau fresco	bacalhau fresco|lombos de bacalhau fresco	salgado|seco|demolhado|pataniscas|bolinhos|pastéis	bacalhau salgado=鹽漬乾鱈魚（要泡水去鹽）	fish	counter	some	pescada（無鬚鱈，口感接近又便宜）	bacalhau 幾乎都指鹽漬鱈魚，鮮的要認明 fresco	llm
+hake	Pescada	filetes de pescada|pescada|postas de pescada	panados|panada|douradinhos|croquetes|delícias		frozen	pack	common	bacalhau demolhado（已去鹽的鹽漬鱈）	葡萄牙最常見的白肉魚；冷凍 filetes 最划算	llm
+shrimp	Miolo de camarão	miolo de camarão cru|miolo de camarão|camarão cru	cozido|panado|panados|alho|surimi|delícias	camarão cozido=已煮熟的蝦（再炒會老）	frozen	pack	common	camarão cru inteiro（帶殼帶頭，自己剝）	miolo 是去殼蝦仁，認明 cru（生）	llm
+squid	Argolas de lula	argolas de lula|lulas limpas|lula	panadas|douradas|tinta	romana=裹粉酥炸魷魚圈（à romana）	frozen	pack	common	choco（花枝）	argolas 免處理；pota 較便宜但肉較韌	llm
+mussels	Mexilhão	mexilhão|mexilhão vivo|miolo de mexilhão	escabeche|conserva|molho|picante	mexilhão em escabeche=醃漬淡菜罐頭	fish	pack	common	amêijoa	活的網袋裝在魚區；冷凍 miolo 是去殼肉，多已煮熟	llm
+clams	Amêijoa	amêijoa|amêijoa japonesa|amêijoa boa	conserva|natural|molho		fish	pack	some	berbigão（鳥蛤，較便宜）	買回來泡鹽水吐沙	llm
+tuna_can	Atum em lata	atum em óleo|atum ao natural|atum em azeite	salada|patê		dry	pack	common	cavala em azeite	常備品；葡萄牙罐頭魚選擇很多	llm
+mackerel	Cavala	filetes de cavala|cavala em azeite|cavala fresca	patê	carapau=竹筴魚（不是鯖魚）	dry	pack	common	sardinhas em lata	罐頭拌飯拌沙拉；新鮮的在魚櫃很便宜	llm
+salted_cod	Bacalhau demolhado	bacalhau demolhado|lombos de bacalhau demolhado|bacalhau desfiado	pataniscas|bolinhos|pastéis|brás|natas	pastéis de bacalhau=炸鱈魚球（成品）|bolinhos de bacalhau=炸鱈魚球（成品）|bacalhau com natas=鱈魚奶油焗（成品）	frozen	pack	common	pescada	冷凍 demolhado 已去鹽；乾鹽漬整條要泡水1–3天	llm
+sardines	Sardinha	sardinha fresca|sardinhas em azeite|sardinhas em óleo	patê		fish	pack	common	cavala	新鮮的夏天（6–9月）最肥；罐頭全年都有	llm
+green_onion	Cebolinha fresca	cebolinha fresca|cebolinha	frasco|seca|seco|desidratada|desidratado|francesa	cebolinho=細香蔥（chives，很細，20–30g 香草小盒）|alho francês=韭蔥（粗、像洋蔥，不能當青蔥）	produce	pack	some	cebola nova（帶綠葉的嫩洋蔥，取蔥綠用）	cebolinho 是細香蔥；cebola nova 是球莖大的嫩洋蔥	llm
+onion	Cebola	cebola|cebolas	frita|crocante|desidratada	cebola frita=炸洋蔥酥	produce	loose	common	cebola roxa（紫洋蔥）	散裝秤重或整袋買	llm
+garlic	Alho	alho|alho seco|alho roxo	picado|pó|granulado|negro	alho francês=韭蔥（不是大蒜）	produce	loose	common	alho picado（罐裝或冷凍蒜末）	散裝或網袋裝	llm
+ginger	Gengibre	gengibre|gengibre fresco	pó|moído|bebida|chá|shot|sumo	gengibre em pó=薑粉	produce	loose	common	gengibre em pó（風味差很多）	生鮮區散裝秤重	llm
+tomato	Tomate	tomate chucha|tomate cacho|tomate	polpa|pelado|concentrado|seco|ketchup|sumo		produce	loose	common	polpa de tomate（番茄泥，煮醬用）		llm
+potato	Batata	batata|batatas|batata branca	frita|fritas|palha|chips|doce	batata doce=地瓜（不是馬鈴薯）|batatas fritas=洋芋片／薯條	produce	loose	common	batata-doce（地瓜）	散裝秤重或整袋（saco）買	llm
+carrot	Cenoura	cenoura|cenouras	sumo|sopa|creme		produce	pack	common	abóbora		llm
+cabbage	Couve coração	couve coração|repolho|couve	roxa|bruxelas|flor	couve galega=葡式羽衣甘藍（不結球，切絲煮 caldo verde 用）	produce	loose	common	repolho（圓高麗菜）	尖頭的 couve coração 口感最像台灣高麗菜	llm
+napa_cabbage	Couve chinesa	couve chinesa			produce	loose	some	couve coração	部分分店才有；亞洲超市較常見	llm
+bok_choy	Pak choi	pak choi|bok choy			produce	pack	some	grelos（蕪菁嫩莖葉，略苦）	時有時無	llm
+spinach	Espinafres	espinafres frescos|espinafres|espinafres congelados	creme|lasanha|quiche	esparregado=調味菠菜泥（已煮好）	produce	pack	common	grelos	冷凍的方便又便宜	llm
+broccoli	Brócolos	brócolos	creme|sopa		produce	loose	common	couve-flor	葡萄牙寫 brócolos（巴西寫 brócolis）	llm
+cauliflower	Couve-flor	couve-flor	gratinada|creme|sopa		produce	loose	common	brócolos		llm
+bell_pepper	Pimento vermelho	pimento vermelho|pimentos vermelhos	assado|assados|recheado|conserva|massa	massa de pimentão=紅椒醬（醃肉用）	produce	loose	common	pimento verde	pimento 是甜椒；pimenta 是胡椒	llm
+green_pepper	Pimento verde	pimento verde|pimentos verdes	assado|recheado|conserva|massa		produce	loose	common	pimento vermelho		llm
+eggplant	Beringela	beringela|beringelas	grelhada|conserva		produce	loose	common	curgete		llm
+zucchini	Curgete	curgete|curgetes	esparguete|creme|sopa|grelhada		produce	loose	common	beringela	葡萄牙叫 curgete（巴西叫 abobrinha）	llm
+cucumber	Pepino	pepino|pepinos	vinagre|conserva|pickles		produce	loose	common			llm
+mushroom	Cogumelos brancos	cogumelos brancos|cogumelos frescos|cogumelos champignon	conserva|lata|frasco|creme|sopa	cogumelos em conserva=罐頭蘑菇	produce	pack	common	cogumelos portobello		llm
+shiitake	Cogumelos shiitake	cogumelos shiitake|shiitake	desidratados|secos|seco|pó		produce	pack	some	cogumelos portobello		llm
+dried_shiitake	Cogumelos shiitake secos	shiitake seco|cogumelos shiitake secos|cogumelos secos			asian	pack	asian_shop	cogumelos secos（其他乾菇，香氣不同）		llm
+bean_sprouts	Rebentos de soja	rebentos de soja	frasco|conserva		produce	pack	some		超市多為罐裝；新鮮的亞洲超市較常見	llm
+leek	Alho-francês	alho francês	creme|sopa		produce	loose	common	cebola	粗、像洋蔥，煮湯燉菜用，不能當青蔥	llm
+chili	Malagueta	malagueta|malaguetas|piri-piri fresco	molho|seca|secas|moída|pasta|óleo|azeite		produce	pack	some	piri-piri seco（乾辣椒）	辣椒叫 malagueta 或 piri-piri；pimenta 是胡椒	llm
+cilantro	Coentros	coentros|coentros frescos	sementes|grão|moídos|pó|secos	salsa=巴西里（平葉，長得像香菜）	produce	pack	common		葡萄牙料理常用，一把很便宜	llm
+basil	Manjericão	manjericão fresco|manjericão|manjericão em vaso	seco|pesto|molho		produce	pack	common	manjericão seco	西式甜羅勒，不是九層塔	llm
+thai_basil	Manjericão tailandês	manjericão tailandês|thai basil			produce	pack	asian_shop		一般超市沒有；manjericão 是西式甜羅勒	llm
+lettuce	Alface	alface iceberg|alface romana|alface			produce	loose	common			llm
+daikon	Daikon	daikon|nabo japonês		rabanete=小紅蘿蔔（不是白蘿蔔）|rabanetes=小紅蘿蔔（不是白蘿蔔）	produce	loose	asian_shop	nabo（蕪菁，口感接近）	nabo 是蕪菁，不是白蘿蔔	llm
+corn	Milho doce	milho doce|maçaroca de milho	pipocas|farinha|flocos|amido		dry	pack	common			llm
+pumpkin	Abóbora	abóbora|abóbora manteiga|abóbora em pedaços	sopa|creme|pevides|sementes	doce de abóbora=南瓜果醬	produce	loose	common	batata-doce		llm
+sweet_potato	Batata-doce	batata doce	fritas|chips|palitos		produce	loose	common	abóbora		llm
+lemon	Limão	limão|limões	sumo|refrigerante|gelado|bolo|chá		produce	loose	common	lima（萊姆）		llm
+celery	Aipo	aipo	sal|sopa		produce	pack	common			llm
+eggs	Ovos	ovos|ovos classe m	codorniz|chocolate	ovos de codorniz=鵪鶉蛋	chilled	pack	common			llm
+tofu	Tofu natural	tofu natural|tofu firme|tofu	fumado|marinado|sedoso	tofu fumado=煙燻豆腐	chilled	pack	some		冷藏素食區；亞洲超市更便宜	llm
+silken_tofu	Tofu sedoso	tofu sedoso|tofu silken	firme		chilled	pack	asian_shop	tofu natural		llm
+milk	Leite meio-gordo	leite meio gordo|leite gordo|leite magro	chocolate|achocolatado|condensado|evaporado	leite condensado=煉乳	dry	pack	common		多為常溫 UHT；冷藏鮮奶叫 leite fresco	llm
+butter	Manteiga	manteiga sem sal|manteiga com sal|manteiga	amendoim|ervas|alho	creme vegetal=植物性乳瑪琳（不是奶油）|margarina=乳瑪琳|manteiga de amendoim=花生醬	chilled	pack	common	azeite	com sal 含鹽、sem sal 無鹽，烘焙用 sem sal	llm
+cream	Natas para culinária	natas para culinária|natas	soja|spray|vegetal|vegetais	pastéis de nata=葡式蛋塔|pastel de nata=葡式蛋塔	chilled	pack	common	natas para bater（打發用，也能煮）		llm
+rice_short	Arroz carolino	arroz carolino	cozido|pronto|microondas	arroz doce=葡式米布丁（甜點）	dry	pack	common	arroz para sushi（較貴）	carolino 是日本種米，黏性最接近台灣米	llm
+rice_long	Arroz agulha	arroz agulha|arroz basmati|arroz vaporizado	cozido|pronto|microondas	arroz doce=葡式米布丁（甜點）	dry	pack	common	arroz carolino		llm
+pasta	Esparguete	esparguete|massa esparguete	recheada|instantânea		dry	pack	common		葡萄牙寫 esparguete；massa 泛指麵食	llm
+noodles_asian	Noodles	noodles|massa chinesa|noodles de ovo	instantâneos|instantâneas|sabor|copo|caril|arroz		asian	pack	some	esparguete		llm
+rice_noodles	Noodles de arroz	noodles de arroz|massa de arroz|vermicelli de arroz	instantâneos|sabor		asian	pack	some			llm
+flour	Farinha de trigo sem fermento	farinha sem fermento|farinha de trigo|farinha tipo 65	milho|integral|centeio|arroz|amido		dry	pack	common		認明 sem fermento；com fermento 是自發粉	llm
+cornstarch	Farinha amido de milho	amido de milho|maizena|farinha amido de milho	amarela|amarelo|broa|t70	polenta=玉米粗粉（不能勾芡）	dry	pack	common	fécula de batata（日式太白粉更接近）	認明 amido；只寫 farinha de milho 的是玉米粗粉	llm
+bread	Pão de forma	pão de forma	ralado|tostas|torradas	pão ralado=麵包粉	bakery	pack	common			llm
+lentils	Lentilhas	lentilhas|lentilhas cozidas	sopa		dry	pack	common	grão-de-bico	乾的最便宜；罐裝 cozidas 即食	llm
+chickpeas	Grão-de-bico	grão de bico cozido|grão de bico	farinha|húmus|hummus|snack		dry	pack	common	feijão branco cozido（白腰豆）	玻璃罐裝熟豆最方便	llm
+canned_tomato	Polpa de tomate	polpa de tomate|tomate pelado|tomate triturado	ketchup|molho	concentrado de tomate=番茄糊（極濃縮，少量用）	dry	pack	common	tomate（新鮮番茄）	做醬用	llm
+dumpling_wrappers	Dumpling wrappers	dumpling wrappers|gyoza|wonton	frango|porco|legumes|vegetais|camarão		frozen	pack	asian_shop		亞洲超市冷凍櫃，包裝多為英文或中文	llm
+soy_sauce	Molho de soja	molho de soja	teriyaki|agridoce	molho teriyaki=照燒醬（甜）	sauces	pack	common			llm
+oyster_sauce	Molho de ostra	molho de ostra|molho de ostras			asian	pack	asian_shop	molho de soja + açúcar（只是頂替）		llm
+sesame_oil	Óleo de sésamo	óleo de sésamo torrado|óleo de sésamo			asian	pack	some		沒有替代	llm
+rice_wine	Vinho de arroz	vinho de arroz			asian	pack	asian_shop	vinho branco seco（頂替用）		llm
+shaoxing_wine	Vinho de Shaoxing	vinho shaoxing|vinho de arroz shaoxing			asian	pack	asian_shop	vinho da Madeira seco（頂替用）		llm
+black_vinegar	Vinagre negro chinês	vinagre negro|vinagre chinkiang		vinagre balsâmico=義式巴薩米克醋（偏甜）	asian	pack	asian_shop	vinagre de vinho tinto + molho de soja + açúcar		llm
+rice_vinegar	Vinagre de arroz	vinagre de arroz			sauces	pack	some	vinagre de vinho branco		llm
+fish_sauce	Molho de peixe	molho de peixe|nam pla			asian	pack	asian_shop		沒有替代	llm
+doubanjiang	Doubanjiang	doubanjiang|chili bean sauce|toban djan			asian	pack	asian_shop		沒有替代	llm
+sichuan_pepper	Pimenta de Sichuan	pimenta de sichuan|sichuan pepper			asian	pack	asian_shop		沒有替代	llm
+star_anise	Anis estrelado	anis estrelado|badiana		erva-doce=洋茴香籽（不是八角）	sauces	pack	some		香料區	llm
+five_spice	Cinco especiarias	cinco especiarias|five spice			asian	pack	asian_shop			llm
+miso	Miso	pasta de miso|miso	sopa|instantânea		asian	pack	some	caldo de galinha + molho de soja（沒有發酵香）		llm
+gochujang	Gochujang	gochujang			asian	pack	asian_shop			llm
+mirin	Mirin	mirin			asian	pack	some	vinho branco + açúcar（頂替用）		llm
+curry_roux	Caril japonês	golden curry|caril japonês|curry japonês	pó	caril em pó=咖哩粉（印度式，不是日式咖哩塊）	asian	pack	asian_shop		葡萄牙的咖哩叫 caril	llm
+kimchi	Kimchi	kimchi			chilled	pack	some			llm
+frozen_dumplings	Gyozas	gyozas|gyoza|dumplings		crepes chineses=春捲（不是水餃）|crepe chinês=春捲（不是水餃）	frozen	pack	some		亞洲超市冷凍櫃選擇多	llm
+sugar	Açúcar branco	açúcar branco|açúcar granulado	pó	açúcar em pó=糖粉（不是砂糖）	dry	pack	common	açúcar amarelo（淺色紅糖）		llm
+salt	Sal fino	sal fino|sal marinho	grosso|ervas|flor		dry	pack	common		sal grosso 是粗鹽，烤魚用	llm
+black_pepper	Pimenta preta moída	pimenta preta moída|pimenta preta			sauces	pack	common			llm
+white_pepper	Pimenta branca moída	pimenta branca moída|pimenta branca			sauces	pack	common	pimenta preta		llm
+olive_oil	Azeite	azeite|azeite virgem extra		óleo de bagaço=橄欖粕油（較次級的精煉油，不是 azeite）	sauces	pack	common	óleo de girassol	橄欖油叫 azeite 不叫 óleo；爆香用一般 azeite	llm
+sunflower_oil	Óleo de girassol	óleo de girassol			sauces	pack	common	óleo alimentar（混合植物油）		llm
+chicken_stock	Caldo de galinha	caldo de galinha|caldo de frango			dry	pack	common		雞湯塊多寫 galinha（母雞）	llm
+paprika	Colorau	colorau|pimentão doce|paprika			sauces	pack	common		colorau 是甜紅椒粉；要辣找 piri-piri	llm
+honey	Mel	mel	rebuçados|bolachas|cereais	mel de cana=甘蔗糖蜜（不是蜂蜜）	dry	pack	common			llm
+sesame_seeds	Sementes de sésamo	sementes de sésamo|sésamo	óleo|barra|barras		sauces	pack	common			llm
