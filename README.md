@@ -71,7 +71,7 @@ LIVE=1 python3 -m unittest discover -s tests -t . -p test_live.py   # network ca
 
 ## Credits
 
-Started as `spain-cooking`, a skill a Taiwanese student in Spain built for their own kitchen. This version was built with Claude Code: Claude Opus helped plan the architecture and Claude Sonnet wrote the code, with product decisions made by the author.
+Started as `spain-cooking`, a skill the author built for their own kitchen as a Taiwanese student in Spain, and extended to the rest of Europe. Built with Claude Code.
 
 ## License
 
