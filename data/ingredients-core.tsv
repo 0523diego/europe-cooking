@@ -1,0 +1,108 @@
+id	zh	alias	en	kind	wiki
+chicken_breast	雞胸肉	雞胸	chicken breast	fresh	Chicken_as_food
+chicken_thigh	去骨雞腿肉	雞腿排|雞腿肉|去骨雞腿	boneless chicken thigh	fresh	Chicken_as_food
+chicken_drumstick	帶骨雞腿	棒棒腿|小雞腿|雞腿	chicken drumstick	fresh	Chicken_as_food
+chicken_wing	雞翅	雞翅膀|二節翅	chicken wings	fresh	Buffalo_wing
+whole_chicken	全雞	整隻雞	whole chicken	fresh	Chicken_as_food
+pork_loin	豬里肌	里肌肉|大里肌|豬排	pork loin	fresh	Pork_loin
+pork_belly	豬五花	五花肉|三層肉|豬腩	pork belly	fresh	Pork_belly
+pork_ribs	豬肋排	排骨|豬排骨|小排	pork ribs	fresh	Spare_ribs
+pork_mince	豬絞肉	絞肉|豬肉末	minced pork	fresh	Ground_meat
+beef_mince	牛絞肉	牛肉末	minced beef	fresh	Ground_beef
+beef_steak	牛排	牛排肉|沙朗	beef steak	fresh	Steak
+beef_stew	燉煮牛肉塊	牛腱|牛肋條|燉牛肉	stewing beef	fresh	Beef
+bacon	培根	煙燻培根	bacon	packaged	Bacon
+chorizo	西班牙臘腸	chorizo|辣香腸	chorizo	packaged	Chorizo
+lamb	羊肉	羊排|羊腿	lamb	fresh	Lamb_and_mutton
+ham_sliced	熟火腿片	火腿片|火腿	cooked ham slices	packaged	Ham
+salmon	鮭魚	三文魚|鮭魚排	salmon fillet	fresh	Salmon_as_food
+cod	鱈魚	大西洋鱈	cod fillet	fresh	Cod_as_food
+hake	無鬚鱈	白肉魚|鱈魚排	hake	fresh	Merluccius
+shrimp	蝦仁	蝦|生蝦|白蝦	raw shrimp	fresh	Shrimp_and_prawn_as_food
+squid	魷魚	透抽|花枝圈|中卷	squid	fresh	Squid_as_food
+mussels	淡菜	孔雀蛤|貽貝	mussels	fresh	Mussel
+clams	蛤蜊	蛤仔|海瓜子	clams	fresh	Clam
+tuna_can	鮪魚罐頭	鮪魚	canned tuna	packaged	Canned_fish
+mackerel	鯖魚	青花魚|鯖魚罐頭	mackerel	fresh	Mackerel_as_food
+salted_cod	鹽漬鱈魚	鹹鱈魚	salted cod	packaged	Dried_and_salted_cod
+sardines	沙丁魚	沙丁魚罐頭	sardines	fresh	Sardines_as_food
+green_onion	青蔥	蔥|蔥花|葱	spring onion	fresh	Scallion
+onion	洋蔥	黃洋蔥	onion	fresh	Onion
+garlic	大蒜	蒜頭|蒜	garlic	fresh	Garlic
+ginger	薑	老薑|嫩薑|生薑	ginger	fresh	Ginger
+tomato	番茄	蕃茄|西紅柿	tomato	fresh	Tomato
+potato	馬鈴薯	洋芋|土豆	potato	fresh	Potato
+carrot	紅蘿蔔	胡蘿蔔	carrot	fresh	Carrot
+cabbage	高麗菜	甘藍|包心菜	cabbage	fresh	Cabbage
+napa_cabbage	大白菜	白菜|山東白菜	napa cabbage	fresh	Napa_cabbage
+bok_choy	青江菜	小白菜|湯匙菜	bok choy	fresh	Bok_choy
+spinach	菠菜		spinach	fresh	Spinach
+broccoli	綠花椰菜	花椰菜|青花菜	broccoli	fresh	Broccoli
+cauliflower	白花椰菜	白花菜	cauliflower	fresh	Cauliflower
+bell_pepper	紅甜椒	甜椒|彩椒	red bell pepper	fresh	Bell_pepper
+green_pepper	青椒	綠甜椒	green pepper	fresh	Bell_pepper
+eggplant	茄子		eggplant	fresh	Eggplant
+zucchini	櫛瓜	西葫蘆	zucchini	fresh	Zucchini
+cucumber	小黃瓜	黃瓜	cucumber	fresh	Cucumber
+mushroom	蘑菇	洋菇	button mushroom	fresh	Agaricus_bisporus
+shiitake	新鮮香菇	香菇	fresh shiitake	fresh	Shiitake
+dried_shiitake	乾香菇	香菇乾|冬菇	dried shiitake	asian	Shiitake
+bean_sprouts	豆芽菜	綠豆芽|豆芽	bean sprouts	fresh	Bean_sprout
+leek	韭蔥	蒜苗|大蔥	leek	fresh	Leek
+chili	新鮮辣椒	辣椒|朝天椒	fresh chili	fresh	Chili_pepper
+cilantro	香菜	芫荽	coriander leaves	fresh	Coriander
+basil	甜羅勒	羅勒	sweet basil	fresh	Basil
+thai_basil	九層塔	塔香	Thai basil	fresh	Thai_basil
+lettuce	生菜	萵苣|美生菜|蘿蔓	lettuce	fresh	Lettuce
+daikon	白蘿蔔	菜頭	daikon radish	fresh	Daikon
+corn	玉米	玉米粒|甜玉米	sweet corn	packaged	Sweet_corn
+pumpkin	南瓜		pumpkin	fresh	Pumpkin
+sweet_potato	地瓜	番薯|紅薯	sweet potato	fresh	Sweet_potato
+lemon	檸檬		lemon	fresh	Lemon
+celery	西洋芹	芹菜	celery	fresh	Celery
+eggs	雞蛋	蛋	eggs	packaged	Egg_as_food
+tofu	板豆腐	豆腐|老豆腐|硬豆腐	firm tofu	packaged	Tofu
+silken_tofu	嫩豆腐	絹豆腐|涼拌豆腐	silken tofu	asian	Tofu
+milk	牛奶	鮮奶	milk	packaged	Milk
+butter	奶油	無鹽奶油|牛油	butter	packaged	Butter
+cream	鮮奶油	動物性鮮奶油|料理用鮮奶油	cooking cream	packaged	Cream
+rice_short	短粒米	圓米|白米|蓬萊米	short-grain rice	packaged	Japonica_rice
+rice_long	長米	長粒米|印度米	long-grain rice	packaged	Rice
+pasta	義大利麵	直麵|通心粉	pasta	packaged	Spaghetti
+noodles_asian	中式麵條	麵條|拉麵|雞蛋麵	wheat noodles	asian	Chinese_noodles
+rice_noodles	米粉	米線|河粉	rice noodles	asian	Rice_vermicelli
+flour	中筋麵粉	麵粉	wheat flour	packaged	Flour
+cornstarch	太白粉	玉米粉|勾芡粉|地瓜粉	cornstarch	packaged	Corn_starch
+bread	吐司	麵包|白吐司	sliced bread	packaged	Sliced_bread
+lentils	扁豆	小扁豆	lentils	packaged	Lentil
+chickpeas	鷹嘴豆	雪蓮子	chickpeas	packaged	Chickpea
+canned_tomato	番茄罐頭	番茄碎|番茄泥	canned crushed tomatoes	packaged	Canned_tomato
+dumpling_wrappers	水餃皮	餃子皮|餛飩皮	dumpling wrappers	asian	Jiaozi
+soy_sauce	醬油		soy sauce	packaged	Soy_sauce
+oyster_sauce	蠔油		oyster sauce	asian	Oyster_sauce
+sesame_oil	麻油	香油|胡麻油	toasted sesame oil	asian	Sesame_oil
+rice_wine	米酒	料理米酒	rice wine	asian	Rice_wine
+shaoxing_wine	紹興酒	紹興	Shaoxing wine	asian	Shaoxing_wine
+black_vinegar	烏醋	黑醋|鎮江醋	Chinese black vinegar	asian	Chinkiang_vinegar
+rice_vinegar	白醋	米醋	rice vinegar	packaged	Rice_vinegar
+fish_sauce	魚露		fish sauce	asian	Fish_sauce
+doubanjiang	豆瓣醬	辣豆瓣醬	doubanjiang	asian	Doubanjiang
+sichuan_pepper	花椒	花椒粒	Sichuan pepper	asian	Sichuan_pepper
+star_anise	八角	大茴香	star anise	packaged	Illicium_verum
+five_spice	五香粉		five-spice powder	asian	Five-spice_powder
+miso	味噌		miso	asian	Miso
+gochujang	韓式辣醬	韓式辣椒醬	gochujang	asian	Gochujang
+mirin	味醂		mirin	asian	Mirin
+curry_roux	日式咖哩塊	咖哩塊	Japanese curry roux	asian	Japanese_curry
+kimchi	韓式泡菜	泡菜	kimchi	asian	Kimchi
+frozen_dumplings	冷凍水餃	水餃|煎餃	frozen dumplings	asian	Jiaozi
+sugar	砂糖	白糖|糖	sugar	packaged	Sugar
+salt	鹽	食鹽	salt	packaged	Salt
+black_pepper	黑胡椒	胡椒	black pepper	packaged	Black_pepper
+white_pepper	白胡椒粉	白胡椒	white pepper	packaged	White_pepper
+olive_oil	橄欖油		olive oil	packaged	Olive_oil
+sunflower_oil	葵花油	沙拉油|炒菜油	sunflower oil	packaged	Sunflower_oil
+chicken_stock	雞湯塊	雞高湯|雞粉	chicken stock cube	packaged	Bouillon_cube
+paprika	紅椒粉	煙燻紅椒粉	paprika	packaged	Paprika
+honey	蜂蜜		honey	packaged	Honey
+sesame_seeds	白芝麻	芝麻	sesame seeds	packaged	Sesame

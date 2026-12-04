@@ -1,0 +1,50 @@
+{
+  "_doc": "api: live | catalog | planned_html | blocked | none. blocked = tested and refused: never request it. See data/README.md and docs/endpoint-probe-2026-12-04.md.",
+  "es": {"name": "España", "lang": "es", "cur": "EUR", "chains": {
+    "mercadona": {"name": "Mercadona", "api": "live", "adapter": "mercadona", "verified": "2026-12-04", "off_tag": "mercadona"},
+    "dia": {"name": "Dia", "api": "live", "adapter": "dia", "verified": "2026-12-04", "off_tag": "dia"},
+    "consum": {"name": "Consum", "api": "live", "adapter": "consum", "verified": "2026-12-04", "off_tag": "consum"},
+    "lidl": {"name": "Lidl", "api": "blocked", "why": "401 auth", "off_tag": "lidl"},
+    "carrefour": {"name": "Carrefour", "api": "blocked", "why": "403 bot protection", "off_tag": "carrefour"},
+    "eroski": {"name": "Eroski", "api": "blocked", "why": "403 bot protection", "off_tag": "eroski"},
+    "alcampo": {"name": "Alcampo", "api": "blocked", "why": "403 bot protection", "off_tag": "alcampo"},
+    "aldi": {"name": "Aldi", "api": "none", "off_tag": "aldi"}
+  }},
+  "de": {"name": "Deutschland", "lang": "de", "cur": "EUR", "chains": {
+    "rewe": {"name": "REWE", "api": "catalog", "adapter": "rewe", "verified": "2026-12-04", "off_tag": "rewe"},
+    "lidl": {"name": "Lidl", "api": "blocked", "why": "401 auth", "off_tag": "lidl"},
+    "aldi": {"name": "Aldi", "api": "none", "off_tag": "aldi"},
+    "edeka": {"name": "Edeka", "api": "none", "off_tag": "edeka"},
+    "kaufland": {"name": "Kaufland", "api": "none", "off_tag": "kaufland"},
+    "penny": {"name": "Penny", "api": "none", "off_tag": "penny"},
+    "netto": {"name": "Netto", "api": "none", "off_tag": "netto"}
+  }},
+  "fr": {"name": "France", "lang": "fr", "cur": "EUR", "chains": {
+    "carrefour": {"name": "Carrefour", "api": "blocked", "why": "403 bot protection", "off_tag": "carrefour"},
+    "lidl": {"name": "Lidl", "api": "blocked", "why": "401 auth", "off_tag": "lidl"},
+    "leclerc": {"name": "E.Leclerc", "api": "none", "off_tag": "leclerc"},
+    "intermarche": {"name": "Intermarché", "api": "none", "off_tag": "intermarche"},
+    "auchan": {"name": "Auchan", "api": "none", "off_tag": "auchan"},
+    "monoprix": {"name": "Monoprix", "api": "none", "off_tag": "monoprix"}
+  }},
+  "nl": {"name": "Nederland", "lang": "nl", "cur": "EUR", "chains": {
+    "albert-heijn": {"name": "Albert Heijn", "api": "blocked", "why": "403 Akamai", "off_tag": "albert-heijn"},
+    "jumbo": {"name": "Jumbo", "api": "blocked", "why": "403 Akamai", "off_tag": "jumbo"},
+    "lidl": {"name": "Lidl", "api": "blocked", "why": "401 auth", "off_tag": "lidl"},
+    "aldi": {"name": "Aldi", "api": "none", "off_tag": "aldi"},
+    "plus": {"name": "PLUS", "api": "none", "off_tag": "plus"}
+  }},
+  "it": {"name": "Italia", "lang": "it", "cur": "EUR", "chains": {
+    "esselunga": {"name": "Esselunga", "api": "none", "off_tag": "esselunga"},
+    "conad": {"name": "Conad", "api": "none", "off_tag": "conad"},
+    "coop": {"name": "Coop", "api": "none", "off_tag": "coop"},
+    "lidl": {"name": "Lidl", "api": "blocked", "why": "401 auth", "off_tag": "lidl"},
+    "carrefour": {"name": "Carrefour", "api": "none", "off_tag": "carrefour"}
+  }},
+  "pt": {"name": "Portugal", "lang": "pt", "cur": "EUR", "chains": {
+    "continente": {"name": "Continente", "api": "planned_html", "why": "HTML only, brittle", "off_tag": "continente"},
+    "pingo-doce": {"name": "Pingo Doce", "api": "none", "off_tag": "pingo-doce"},
+    "lidl": {"name": "Lidl", "api": "none", "off_tag": "lidl"},
+    "aldi": {"name": "Aldi", "api": "none", "off_tag": "aldi"}
+  }}
+}
